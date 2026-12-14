@@ -58,3 +58,18 @@ Use EvalPlus 0.3.1, the two recorded dataset releases, and selected IDs in the m
 - llama.cpp engine commit: https://github.com/ggml-org/llama.cpp/commit/467be7e230bcba3ba9464fd6b3e594b3c6ed1beb ; current speculative decoding documentation: https://github.com/ggml-org/llama.cpp/blob/master/docs/speculative.md ; server documentation: https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md .
 - GGUF repository as reported in local logs: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF ; revision `3260a77d6f04ad2a5b227b1915b6a1d148140fad` (verified through the Hugging Face revision API on December 14, 2026).
 - Primary experimental evidence: supplied tournament console transcript; coding-generation ZIP; final EvalPlus ZIP; context matrix ZIP and console log; follow-up reasoning ZIP. SHA-256 identifiers in `data/source_checksums.json`. Raw server logs retained by study owner; public data has runtime paths, standalone reasoning traces, and raw server logs removed. Source records, not a new inference rerun, underlie the figures. No private account balance or personal machine identifiers are included.
+
+
+## Data Availability
+
+All numerical benchmark results, task-level evaluation outcomes,
+context experiments, reasoning results and analysis scripts are
+included in this repository.
+
+The 200 generated coding samples are retained privately by the
+author and are not included in the public release.
+
+The public audit reproduces the recorded statistical analysis
+without executing model-generated code.
+
+Original inference notebooks and model weights are not distributed.

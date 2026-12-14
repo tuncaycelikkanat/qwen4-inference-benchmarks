@@ -4,5 +4,6 @@ Context: {'success': 27, 'insufficient_headroom': 5, 'oom': 8} 81/81 retrieval; 
 Follow-up: numeric 108/108, strict format 0/108; 3 distinct tasks
 Longest actual follow-up input: 130752
 Recorded draft acceptance: 8365 / 9032
-All 200 recorded samples accounted for. No generated code was executed.
+SKIP: Private generated code samples not distributed.
+No generated code was executed.
 PASS: source-derived analysis assertions

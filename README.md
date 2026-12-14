@@ -364,3 +364,18 @@ by these projects or the author's affiliated institution is claimed.
 No model weights are redistributed.
 
 See [LICENSE](LICENSE) and [LICENSE_NOTICE.md](LICENSE_NOTICE.md).
+
+
+## Data Availability
+
+All numerical benchmark results, task-level evaluation outcomes,
+context experiments, reasoning results and analysis scripts are
+included in this repository.
+
+The 200 generated coding samples are retained privately by the
+author and are not included in the public release.
+
+The public audit reproduces the recorded statistical analysis
+without executing model-generated code.
+
+Original inference notebooks and model weights are not distributed.
