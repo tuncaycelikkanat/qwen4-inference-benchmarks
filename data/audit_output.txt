@@ -1,0 +1,8 @@
+EvalPlus: paired counts 83 13 1 3 exact p = 0.625
+Exploratory paired stratified bootstrap 95% percentile interval (percentage points): [-2.  6.]
+Context: {'success': 27, 'insufficient_headroom': 5, 'oom': 8} 81/81 retrieval; strict reasoning 0/27
+Follow-up: numeric 108/108, strict format 0/108; 3 distinct tasks
+Longest actual follow-up input: 130752
+Recorded draft acceptance: 8365 / 9032
+All 200 recorded samples accounted for. No generated code was executed.
+PASS: source-derived analysis assertions

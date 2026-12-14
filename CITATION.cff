@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the technical report below."
+
+title: "Qwen4 Inference Benchmarks"
+type: software
+version: "1.0.0"
+
+authors:
+  - given-names: "Tuncay"
+    family-names: "Çelikkanat"
+    affiliation: "Erciyes University"
+    orcid: "https://orcid.org/0009-0000-3403-3263"
+
+repository-code: "https://github.com/tuncaycelikkanat/qwen4-inference-benchmarks"
+
+license:
+  - MIT
+  - CC-BY-4.0
+
+abstract: >-
+  An empirical evaluation of Qwen4-35B-A3B inference on a
+  single NVIDIA L4 24 GB GPU, investigating quantization,
+  long-context inference, KV-cache optimization, multi-token
+  prediction, coding accuracy, memory consumption,
+  and compute-unit efficiency.
+
+keywords:
+  - large language models
+  - Qwen4
+  - mixture of experts
+  - quantization
+  - llama.cpp
+  - NVIDIA L4
+  - long-context inference
+  - KV cache
+  - speculative decoding
+  - multi-token prediction
+  - EvalPlus
+  - inference optimization
+  - reproducible research
+
+preferred-citation:
+  type: report
+  title: "Running Qwen4-35B-A3B on a Single 24 GB GPU: An Empirical Study of Quantization, KV-Cache Capacity, Speculative Decoding, Coding Accuracy and Compute-Unit Efficiency"
+  authors:
+    - given-names: "Tuncay"
+      family-names: "Çelikkanat"
+      affiliation: "Erciyes University"
+      orcid: "https://orcid.org/0009-0000-3403-3263"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/tuncaycelikkanat/qwen4-inference-benchmarks"

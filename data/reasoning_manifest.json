@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "input_lengths": [
+    4096,
+    16384,
+    32768,
+    65536,
+    131072
+  ],
+  "thinking_modes": [
+    false,
+    true
+  ],
+  "mtp_options": [
+    0,
+    2
+  ],
+  "kv": "q8_0",
+  "tasks": [
+    {
+      "id": "pricing_dependencies",
+      "fragments": [
+        "\n# FILE: settings.py\nBASE_PRICE = 125\nDISCOUNT = 20\nTAX = 18\nSHIPPING = 15\n",
+        "\n# FILE: pricing.py\nfrom settings import BASE_PRICE, DISCOUNT\n\ndef subtotal(quantity):\n    return BASE_PRICE * quantity * (100 - DISCOUNT) / 100\n",
+        "\n# FILE: checkout.py\nfrom settings import TAX, SHIPPING\nfrom pricing import subtotal\n\ndef total(quantity):\n    return subtotal(quantity) * (100 + TAX) / 100 + SHIPPING\n"
+      ],
+      "question": "What is the return value of total(3)?",
+      "expected": 369.0
+    },
+    {
+      "id": "configuration_dependencies",
+      "fragments": [
+        "\n# FILE: config.py\nWORKERS = 8\nBATCH_SIZE = 24\nMAX_RETRIES = 3\n",
+        "\n# FILE: scheduler.py\nfrom config import WORKERS, BATCH_SIZE\n\ndef capacity():\n    return WORKERS * BATCH_SIZE\n",
+        "\n# FILE: service.py\nfrom scheduler import capacity\nfrom config import MAX_RETRIES\n\ndef maximum_attempts():\n    return capacity() * (MAX_RETRIES + 1)\n"
+      ],
+      "question": "What does maximum_attempts() return?",
+      "expected": 768.0
+    },
+    {
+      "id": "inventory_dependencies",
+      "fragments": [
+        "\n# FILE: inventory.py\nINITIAL_STOCK = 240\nRESERVED = 35\nDAMAGED = 12\n",
+        "\n# FILE: warehouse.py\nfrom inventory import INITIAL_STOCK, RESERVED, DAMAGED\n\ndef available():\n    return INITIAL_STOCK - RESERVED - DAMAGED\n",
+        "\n# FILE: fulfillment.py\nfrom warehouse import available\n\ndef remaining():\n    shipped = 48\n    returned = 9\n    return available() - shipped + returned\n"
+      ],
+      "question": "What does remaining() return?",
+      "expected": 154.0
+    }
+  ],
+  "max_output_tokens": 2048
+}

@@ -1,0 +1,5 @@
+model,factor,paired_tasks,off_accuracy,on_accuracy,improved,regressed
+UD-IQ3_XXS,thinking_requested,30,100.0,100.0,0,0
+UD-IQ4_XS,thinking_requested,24,100.0,100.0,0,0
+UD-IQ3_XXS,mtp,30,100.0,100.0,0,0
+UD-IQ4_XS,mtp,24,100.0,100.0,0,0

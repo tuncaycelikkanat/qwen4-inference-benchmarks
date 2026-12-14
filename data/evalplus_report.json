@@ -1,0 +1,1012 @@
+{
+  "scores": [
+    {
+      "model": "UD-IQ3_XXS",
+      "dataset": "humaneval",
+      "questions": 50,
+      "base_pass": 49,
+      "plus_pass": 42,
+      "base_accuracy": 98.0,
+      "plus_accuracy": 84.0
+    },
+    {
+      "model": "UD-IQ3_XXS",
+      "dataset": "mbpp",
+      "questions": 50,
+      "base_pass": 47,
+      "plus_pass": 42,
+      "base_accuracy": 94.0,
+      "plus_accuracy": 84.0
+    },
+    {
+      "model": "UD-IQ4_XS",
+      "dataset": "humaneval",
+      "questions": 50,
+      "base_pass": 47,
+      "plus_pass": 42,
+      "base_accuracy": 94.0,
+      "plus_accuracy": 84.0
+    },
+    {
+      "model": "UD-IQ4_XS",
+      "dataset": "mbpp",
+      "questions": 50,
+      "base_pass": 48,
+      "plus_pass": 44,
+      "base_accuracy": 96.0,
+      "plus_accuracy": 88.0
+    }
+  ],
+  "details": {
+    "UD-IQ3_XXS": {
+      "humaneval": {
+        "failed_tasks": [
+          "HumanEval/134",
+          "HumanEval/154",
+          "HumanEval/39",
+          "HumanEval/76",
+          "HumanEval/89",
+          "HumanEval/91",
+          "HumanEval/97",
+          "HumanEval/99"
+        ],
+        "task_results": {
+          "HumanEval/1": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/102": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/103": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/104": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/105": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/109": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/111": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/118": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/119": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/121": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/123": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/128": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/13": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/133": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/134": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/138": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/139": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/141": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/143": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/148": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/149": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/15": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/150": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/151": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/154": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/16": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/161": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/162": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/20": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/29": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/3": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/35": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/39": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/44": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/48": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/49": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/54": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/68": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/73": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/76": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/77": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/80": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/85": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/86": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/88": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/89": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/91": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "HumanEval/92": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/97": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/99": {
+            "base_pass": true,
+            "plus_pass": false
+          }
+        }
+      },
+      "mbpp": {
+        "failed_tasks": [
+          "Mbpp/103",
+          "Mbpp/20",
+          "Mbpp/310",
+          "Mbpp/415",
+          "Mbpp/559",
+          "Mbpp/581",
+          "Mbpp/630",
+          "Mbpp/781"
+        ],
+        "task_results": {
+          "Mbpp/103": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/116": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/118": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/12": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/120": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/128": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/168": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/171": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/18": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/20": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/227": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/237": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/250": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/260": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/262": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/284": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/297": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/299": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/3": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/301": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/310": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "Mbpp/391": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/409": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/415": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "Mbpp/419": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/458": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/460": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/463": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/474": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/559": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/581": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "Mbpp/585": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/598": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/604": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/630": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/69": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/720": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/730": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/744": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/745": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/752": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/753": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/773": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/781": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/797": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/807": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/809": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/89": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/95": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/99": {
+            "base_pass": true,
+            "plus_pass": true
+          }
+        }
+      }
+    },
+    "UD-IQ4_XS": {
+      "humaneval": {
+        "failed_tasks": [
+          "HumanEval/118",
+          "HumanEval/134",
+          "HumanEval/154",
+          "HumanEval/39",
+          "HumanEval/76",
+          "HumanEval/91",
+          "HumanEval/97",
+          "HumanEval/99"
+        ],
+        "task_results": {
+          "HumanEval/1": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/102": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/103": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/104": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/105": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/109": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/111": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/118": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "HumanEval/119": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/121": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/123": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/128": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/13": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/133": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/134": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/138": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/139": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/141": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/143": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/148": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/149": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/15": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/150": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/151": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/154": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/16": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/161": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/162": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/20": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/29": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/3": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/35": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/39": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/44": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/48": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/49": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/54": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/68": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/73": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/76": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "HumanEval/77": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/80": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/85": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/86": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/88": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/89": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/91": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "HumanEval/92": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "HumanEval/97": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "HumanEval/99": {
+            "base_pass": true,
+            "plus_pass": false
+          }
+        }
+      },
+      "mbpp": {
+        "failed_tasks": [
+          "Mbpp/103",
+          "Mbpp/20",
+          "Mbpp/310",
+          "Mbpp/415",
+          "Mbpp/559",
+          "Mbpp/630"
+        ],
+        "task_results": {
+          "Mbpp/103": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/116": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/118": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/12": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/120": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/128": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/168": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/171": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/18": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/20": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/227": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/237": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/250": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/260": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/262": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/284": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/297": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/299": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/3": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/301": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/310": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "Mbpp/391": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/409": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/415": {
+            "base_pass": false,
+            "plus_pass": false
+          },
+          "Mbpp/419": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/458": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/460": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/463": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/474": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/559": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/581": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/585": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/598": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/604": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/630": {
+            "base_pass": true,
+            "plus_pass": false
+          },
+          "Mbpp/69": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/720": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/730": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/744": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/745": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/752": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/753": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/773": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/781": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/797": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/807": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/809": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/89": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/95": {
+            "base_pass": true,
+            "plus_pass": true
+          },
+          "Mbpp/99": {
+            "base_pass": true,
+            "plus_pass": true
+          }
+        }
+      }
+    }
+  },
+  "paired_comparison": {
+    "both_pass": [
+      "HumanEval/1",
+      "HumanEval/102",
+      "HumanEval/103",
+      "HumanEval/104",
+      "HumanEval/105",
+      "HumanEval/109",
+      "HumanEval/111",
+      "HumanEval/119",
+      "HumanEval/121",
+      "HumanEval/123",
+      "HumanEval/128",
+      "HumanEval/13",
+      "HumanEval/133",
+      "HumanEval/138",
+      "HumanEval/139",
+      "HumanEval/141",
+      "HumanEval/143",
+      "HumanEval/148",
+      "HumanEval/149",
+      "HumanEval/15",
+      "HumanEval/150",
+      "HumanEval/151",
+      "HumanEval/16",
+      "HumanEval/161",
+      "HumanEval/162",
+      "HumanEval/20",
+      "HumanEval/29",
+      "HumanEval/3",
+      "HumanEval/35",
+      "HumanEval/44",
+      "HumanEval/48",
+      "HumanEval/49",
+      "HumanEval/54",
+      "HumanEval/68",
+      "HumanEval/73",
+      "HumanEval/77",
+      "HumanEval/80",
+      "HumanEval/85",
+      "HumanEval/86",
+      "HumanEval/88",
+      "HumanEval/92",
+      "Mbpp/116",
+      "Mbpp/118",
+      "Mbpp/12",
+      "Mbpp/120",
+      "Mbpp/128",
+      "Mbpp/168",
+      "Mbpp/171",
+      "Mbpp/18",
+      "Mbpp/227",
+      "Mbpp/237",
+      "Mbpp/250",
+      "Mbpp/260",
+      "Mbpp/262",
+      "Mbpp/284",
+      "Mbpp/297",
+      "Mbpp/299",
+      "Mbpp/3",
+      "Mbpp/301",
+      "Mbpp/391",
+      "Mbpp/409",
+      "Mbpp/419",
+      "Mbpp/458",
+      "Mbpp/460",
+      "Mbpp/463",
+      "Mbpp/474",
+      "Mbpp/585",
+      "Mbpp/598",
+      "Mbpp/604",
+      "Mbpp/69",
+      "Mbpp/720",
+      "Mbpp/730",
+      "Mbpp/744",
+      "Mbpp/745",
+      "Mbpp/752",
+      "Mbpp/753",
+      "Mbpp/773",
+      "Mbpp/797",
+      "Mbpp/807",
+      "Mbpp/809",
+      "Mbpp/89",
+      "Mbpp/95",
+      "Mbpp/99"
+    ],
+    "both_fail": [
+      "HumanEval/134",
+      "HumanEval/154",
+      "HumanEval/39",
+      "HumanEval/76",
+      "HumanEval/91",
+      "HumanEval/97",
+      "HumanEval/99",
+      "Mbpp/103",
+      "Mbpp/20",
+      "Mbpp/310",
+      "Mbpp/415",
+      "Mbpp/559",
+      "Mbpp/630"
+    ],
+    "only_iq3_pass": [
+      "HumanEval/118"
+    ],
+    "only_iq4_pass": [
+      "HumanEval/89",
+      "Mbpp/581",
+      "Mbpp/781"
+    ]
+  },
+  "mcnemar_p_value": 0.625,
+  "evaluation_minutes": 4.4725881784333374
+}

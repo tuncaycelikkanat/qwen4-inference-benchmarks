@@ -1,0 +1,14 @@
+{
+  "repository": "unsloth/Qwen4-35B-A3B-GGUF",
+  "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+  "private": false,
+  "gated": false,
+  "created_at": "2026-12-03T04:11:31.000Z",
+  "last_modified": "2026-12-09T11:43:14.000Z",
+  "reported_license": "apache-2.0",
+  "verified_on": "2026-12-14",
+  "verification_method": "Hugging Face model revision API",
+  "revision_verified": true,
+  "local_weight_checksums_verified": false,
+  "api_url": "https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF/revision/3260a77d6f04ad2a5b227b1915b6a1d148140fad"
+}

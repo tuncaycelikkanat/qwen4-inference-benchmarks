@@ -1,0 +1,5 @@
+model,dataset,questions,base_pass,plus_pass,base_accuracy,plus_accuracy
+UD-IQ3_XXS,humaneval,50,49,42,98.0,84.0
+UD-IQ3_XXS,mbpp,50,47,42,94.0,84.0
+UD-IQ4_XS,humaneval,50,47,42,94.0,84.0
+UD-IQ4_XS,mbpp,50,48,44,96.0,88.0

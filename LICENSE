@@ -1,0 +1,26 @@
+Qwen4 Inference Benchmarks
+Copyright (c) 2026 Tuncay Çelikkanat
+
+This repository uses a mixed licensing scheme.
+
+Software:
+Original source code and analysis scripts are licensed
+under the MIT License (SPDX: MIT).
+
+See LICENSES/MIT.txt.
+
+Research materials:
+Original research data, figures, reports and documentation
+are licensed under the Creative Commons Attribution 4.0
+International License (SPDX: CC-BY-4.0).
+
+See LICENSES/CC-BY-4.0.txt.
+https://creativecommons.org/licenses/by/4.0/
+
+Third-party materials:
+Third-party datasets, benchmark prompts, model outputs
+and other externally sourced materials are excluded
+from the above grants where applicable and remain
+subject to their respective rights and license terms.
+
+No ownership of third-party materials is claimed.

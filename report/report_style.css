@@ -1,0 +1,21 @@
+@page { size: A4; margin: 19mm 17mm 19mm; @top-left { content: 'QWEN4  /  SINGLE-GPU INFERENCE STUDY'; font-size: 8pt; color: #526676; font-family: 'DejaVu Sans'; } @top-right { content: 'TECHNICAL REPORT  |  v1.0.0'; font-size: 8pt; color: #526676; font-family: 'DejaVu Sans'; } @bottom-left { content: 'Exploratory study  •  December 2026'; color: #526676; font-size: 8pt; } @bottom-right { content: counter(page) ' / ' counter(pages); color: #526676; font-size: 8pt; } }
+html { font-family: 'DejaVu Sans',sans-serif; color:#243748; font-size:10pt; line-height:1.48; }
+body { max-width: 100%; margin:0; }
+h1 { font-size: 29pt; line-height: 1.14; color:#142B3C; margin: 16mm 0 5mm; font-weight: 700; letter-spacing: -.6pt; }
+h2 { color:#146D77; font-size:17pt; line-height:1.25; margin: 8mm 0 3mm; font-weight:700; break-after:avoid; }
+h1 + h2 { color:#526676; font-size:15pt; font-weight:400; line-height:1.42; margin: 2mm 0 9mm; }
+h3 { font-size:13pt; color:#146D77; margin:6mm 0 2mm; break-after:avoid; }
+p { margin:0 0 3.3mm; orphans:3; widows:3; }
+li { margin:0 0 1.7mm; orphans:2; widows:2; } ul,ol { padding-left: 6mm; }
+strong { color:#142B3C; }
+code { font-family:'DejaVu Sans Mono',monospace; font-size:8.1pt; color:#16475A; overflow-wrap:anywhere; }
+pre { font-size:8pt; white-space:pre-wrap; background:#F0F4F6; padding:3mm; }
+a { color:#146D77; text-decoration:none; overflow-wrap:anywhere; }
+table { border-collapse:collapse; width:100%; font-size:8.1pt; line-height:1.35; margin:3mm 0 5mm; table-layout:auto; }
+thead { display:table-header-group; }
+th { background:#146D77; color:white; text-align:left; font-weight:700; padding:2.2mm 1.6mm; overflow-wrap:anywhere; }
+td { border-bottom: .45pt solid #D8E2E6; padding:1.65mm 1.6mm; overflow-wrap:anywhere; vertical-align:top; }
+tr { break-inside:avoid; } tbody tr:nth-child(even) { background:#F4F7F8; }
+figure { margin:4mm 0 4mm; break-inside:avoid; text-align:center; }
+img { width:100%; height:auto; max-height: 115mm; object-fit:contain; display:block; margin:0 auto; }
+figcaption { color:#526676; font-size:8pt; margin-top:1mm; text-align:left; }

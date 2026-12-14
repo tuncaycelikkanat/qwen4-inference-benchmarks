@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "contexts": [
+    65536,
+    98304,
+    131072,
+    196608,
+    262144
+  ],
+  "kv_types": [
+    "q8_0",
+    "q4_0",
+    "q4_1",
+    "f16"
+  ],
+  "mtp_draft": 2,
+  "minimum_free_vram": 1024,
+  "needle_positions": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "models": [
+    "UD-IQ3_XXS",
+    "UD-IQ4_XS"
+  ]
+}

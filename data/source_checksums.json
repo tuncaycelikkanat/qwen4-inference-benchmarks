@@ -1,0 +1,42 @@
+[
+  {
+    "file": "Pasted text(7).txt",
+    "sha256": "fa5b14f2e1312727ec16f6946245bceb9fdee35dbad024b7959d405f691d8c7f",
+    "bytes": 25207
+  },
+  {
+    "file": "Pasted text(8).txt",
+    "sha256": "ea59ec99ab5fe4faf0f3a80543c292c59bc844fca24fce0ba525fa4eaf618749",
+    "bytes": 57577
+  },
+  {
+    "file": "Pasted text(9).txt",
+    "sha256": "8433fa2a4c99dac3639d32c949839909d77cf4696b13e966b7efd4a835f77bd1",
+    "bytes": 13488
+  },
+  {
+    "file": "Pasted text(10).txt",
+    "sha256": "83c6b3a2a8c9a2dd6adec5c8653eec89e9d790a0524893935aaa9d76185f4661",
+    "bytes": 118789
+  },
+  {
+    "file": "qwen4_coding_benchmark(1).zip",
+    "sha256": "4eb0be36c89f59042ef2bd8a6cd439caca13d5b1c13f958d20080c98c978b0e8",
+    "bytes": 54126
+  },
+  {
+    "file": "qwen4_final_evaluation.zip",
+    "sha256": "ffa272f0d3e3b0572a2de4fb0f7781fa74e1fb9edad44ce54d705b3658450292",
+    "bytes": 85035
+  },
+  {
+    "file": "qwen4_context_benchmark.zip",
+    "sha256": "4d13cde2166658ccb66f92adf851feaccde02ac5217d908e1b3cf4c2c31340f2",
+    "bytes": 460849
+  },
+  {
+    "file": "qwen4_reasoning_benchmark(1).zip",
+    "sha256": "7238dc155bee45f657b0651e51d267b31202bbb89c9f0855fac9c8ab699dd49b",
+    "bytes": 204117
+  }
+]

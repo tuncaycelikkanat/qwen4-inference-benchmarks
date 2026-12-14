@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Model weights
+*.gguf
+*.safetensors
+
+# Temporary files
+*.tmp
+*.partial
+*.zip
+.DS_Store
+
+# Private generated benchmark samples
+data/*_samples.jsonl

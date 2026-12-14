@@ -1,0 +1,3157 @@
+[
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 65536,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 61712,
+      "output_tokens": 56,
+      "prefill_tps": 1356.822241049875,
+      "decode_tps": 86.29291895996636,
+      "prompt_ms": 45482.745,
+      "decode_ms": 637.364,
+      "cached_tokens": 61767,
+      "elapsed_seconds": 46.15696652400038,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 61712,
+        "prompt_ms": 45482.745,
+        "prompt_per_token_ms": 0.7370162205081671,
+        "prompt_per_second": 1356.822241049875,
+        "predicted_n": 56,
+        "predicted_ms": 637.364,
+        "predicted_per_token_ms": 11.588436363636363,
+        "predicted_per_second": 86.29291895996636,
+        "draft_n": 38,
+        "draft_n_accepted": 36
+      },
+      "truncated": false,
+      "submitted_tokens": 61712,
+      "answer": "\nREFERENCE_1 = ORCHID-FD2DC66A4C\nREFERENCE_2 = ORCHID-688F2C6307\nREFERENCE_3 = ORCHID-736DD7258F\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-FD2DC66A4C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-688F2C6307",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-736DD7258F",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**130.5**\n\nWorking:\n- `subtotal(3)` = 125 × 3 × (100 − 20) / 100 = 375 × 0.8 = **300.0**\n- `taxed` = 300.0 × (100 + 18) / 100 = 300.0 × 1.18 = **354.0**\n- `total(3)` = 354.0 + 15 = **369.0**\n\nCorrection — the exact numeric return value is **369.0**.",
+      "prompt_tokens": 59191,
+      "output_tokens": 150,
+      "elapsed_seconds": 45.80939126700105,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 59168
+    },
+    "long_decode": {
+      "prompt_tokens": 59022,
+      "output_tokens": 512,
+      "prefill_tps": 1464.530469997857,
+      "decode_tps": 92.19606331830772,
+      "prompt_ms": 40300.971,
+      "decode_ms": 5542.536,
+      "cached_tokens": 59533,
+      "elapsed_seconds": 45.879175535001195,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59022,
+        "prompt_ms": 40300.971,
+        "prompt_per_token_ms": 0.6828126969604554,
+        "prompt_per_second": 1464.530469997857,
+        "predicted_n": 512,
+        "predicted_ms": 5542.536,
+        "predicted_per_token_ms": 10.846450097847358,
+        "predicted_per_second": 92.19606331830772,
+        "draft_n": 348,
+        "draft_n_accepted": 337
+      },
+      "truncated": false,
+      "submitted_tokens": 59022
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 65536,
+      "kv": "q8_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 61712,
+      "decode_prompt_tokens": 59022,
+      "prefill_tps": 1356.82,
+      "long_decode_tps": 92.2,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 57.93,
+      "used_vram_mib": 17808,
+      "free_vram_mib": 4756,
+      "available_ram_gib": 46.24,
+      "temperature_c": 76,
+      "minutes": 2.5,
+      "estimated_cu": 0.114
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 98304,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 92513,
+      "output_tokens": 55,
+      "prefill_tps": 1381.9328100392916,
+      "decode_tps": 81.75797821604093,
+      "prompt_ms": 66944.644,
+      "decode_ms": 660.486,
+      "cached_tokens": 92567,
+      "elapsed_seconds": 67.6600282390009,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 92513,
+        "prompt_ms": 66944.644,
+        "prompt_per_token_ms": 0.7236241825473176,
+        "prompt_per_second": 1381.9328100392916,
+        "predicted_n": 55,
+        "predicted_ms": 660.486,
+        "predicted_per_token_ms": 12.231222222222222,
+        "predicted_per_second": 81.75797821604093,
+        "draft_n": 38,
+        "draft_n_accepted": 35
+      },
+      "truncated": false,
+      "submitted_tokens": 92513,
+      "answer": "\nREFERENCE_1: ORCHID-77C4AA8D9D\nREFERENCE_2: ORCHID-6C3CE9511B\nREFERENCE_3: ORCHID-CFAE3B3115\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-77C4AA8D9D",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-6C3CE9511B",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-CFAE3B3115",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**147.0**",
+      "prompt_tokens": 88682,
+      "output_tokens": 8,
+      "elapsed_seconds": 65.71104076900156,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 88659
+    },
+    "long_decode": {
+      "prompt_tokens": 88513,
+      "output_tokens": 512,
+      "prefill_tps": 1407.6461779320239,
+      "decode_tps": 56.59911324363869,
+      "prompt_ms": 62880.148,
+      "decode_ms": 9028.41,
+      "cached_tokens": 89024,
+      "elapsed_seconds": 71.96177315100067,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 88513,
+        "prompt_ms": 62880.148,
+        "prompt_per_token_ms": 0.71040579349926,
+        "prompt_per_second": 1407.6461779320239,
+        "predicted_n": 512,
+        "predicted_ms": 9028.41,
+        "predicted_per_token_ms": 17.66812133072407,
+        "predicted_per_second": 56.59911324363869,
+        "draft_n": 405,
+        "draft_n_accepted": 308
+      },
+      "truncated": false,
+      "submitted_tokens": 88513
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 98304,
+      "kv": "q8_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 92513,
+      "decode_prompt_tokens": 88513,
+      "prefill_tps": 1381.93,
+      "long_decode_tps": 56.6,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 88.98,
+      "used_vram_mib": 18390,
+      "free_vram_mib": 4174,
+      "available_ram_gib": 46.23,
+      "temperature_c": 76,
+      "minutes": 3.62,
+      "estimated_cu": 0.1649
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 131072,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 123316,
+      "output_tokens": 67,
+      "prefill_tps": 1337.9634823506128,
+      "decode_tps": 69.74112306455176,
+      "prompt_ms": 92166.94,
+      "decode_ms": 946.357,
+      "cached_tokens": 123382,
+      "elapsed_seconds": 93.18361328799983,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123316,
+        "prompt_ms": 92166.94,
+        "prompt_per_token_ms": 0.7474045541535568,
+        "prompt_per_second": 1337.9634823506128,
+        "predicted_n": 67,
+        "predicted_ms": 946.357,
+        "predicted_per_token_ms": 14.338742424242424,
+        "predicted_per_second": 69.74112306455176,
+        "draft_n": 52,
+        "draft_n_accepted": 40
+      },
+      "truncated": false,
+      "submitted_tokens": 123316,
+      "answer": "\nREFERENCE_1 = ORCHID-912285EB3C\nREFERENCE_2 = ORCHID-508124A897\nREFERENCE_3 = ORCHID-17EFE6B981\n\n\n================================================================\nEnd of Codebase\n================================================================\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-912285EB3C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-508124A897",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-17EFE6B981",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "264.0",
+      "prompt_tokens": 118174,
+      "output_tokens": 6,
+      "elapsed_seconds": 90.12279272199885,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 118151
+    },
+    "long_decode": {
+      "prompt_tokens": 118004,
+      "output_tokens": 512,
+      "prefill_tps": 1363.518687978974,
+      "decode_tps": 54.322965230219346,
+      "prompt_ms": 86543.735,
+      "decode_ms": 9406.703,
+      "cached_tokens": 118515,
+      "elapsed_seconds": 96.02010651199998,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 118004,
+        "prompt_ms": 86543.735,
+        "prompt_per_token_ms": 0.7333966221484017,
+        "prompt_per_second": 1363.518687978974,
+        "predicted_n": 512,
+        "predicted_ms": 9406.703,
+        "predicted_per_token_ms": 18.408420743639923,
+        "predicted_per_second": 54.322965230219346,
+        "draft_n": 427,
+        "draft_n_accepted": 297
+      },
+      "truncated": false,
+      "submitted_tokens": 118004
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 131072,
+      "kv": "q8_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 123316,
+      "decode_prompt_tokens": 118004,
+      "prefill_tps": 1337.96,
+      "long_decode_tps": 54.32,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 88.91,
+      "used_vram_mib": 18992,
+      "free_vram_mib": 3572,
+      "available_ram_gib": 46.2,
+      "temperature_c": 76,
+      "minutes": 4.86,
+      "estimated_cu": 0.2211
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 196608,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 184918,
+      "output_tokens": 41,
+      "prefill_tps": 1258.6872961111453,
+      "decode_tps": 73.93387354350268,
+      "prompt_ms": 146913.376,
+      "decode_ms": 541.024,
+      "cached_tokens": 184958,
+      "elapsed_seconds": 147.56019256400032,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 184918,
+        "prompt_ms": 146913.376,
+        "prompt_per_token_ms": 0.7944785039855503,
+        "prompt_per_second": 1258.6872961111453,
+        "predicted_n": 41,
+        "predicted_ms": 541.024,
+        "predicted_per_token_ms": 13.5256,
+        "predicted_per_second": 73.93387354350268,
+        "draft_n": 28,
+        "draft_n_accepted": 26
+      },
+      "truncated": false,
+      "submitted_tokens": 184918,
+      "answer": " ORCHID-1CB19EDEAB, ORCHID-52B3672F80, ORCHID-0784E9F6CD\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-1CB19EDEAB",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-52B3672F80",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-0784E9F6CD",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "130.0",
+      "prompt_tokens": 177156,
+      "output_tokens": 6,
+      "elapsed_seconds": 142.81246816100065,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 177133
+    },
+    "long_decode": {
+      "prompt_tokens": 176987,
+      "output_tokens": 512,
+      "prefill_tps": 1276.8825800676989,
+      "decode_tps": 56.7348862038077,
+      "prompt_ms": 138608.673,
+      "decode_ms": 9006.804,
+      "cached_tokens": 177498,
+      "elapsed_seconds": 147.71841349399983,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 176987,
+        "prompt_ms": 138608.673,
+        "prompt_per_token_ms": 0.7831573674902677,
+        "prompt_per_second": 1276.8825800676989,
+        "predicted_n": 512,
+        "predicted_ms": 9006.804,
+        "predicted_per_token_ms": 17.62583953033268,
+        "predicted_per_second": 56.7348862038077,
+        "draft_n": 418,
+        "draft_n_accepted": 301
+      },
+      "truncated": false,
+      "submitted_tokens": 176987
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 196608,
+      "kv": "q8_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 184918,
+      "decode_prompt_tokens": 176987,
+      "prefill_tps": 1258.69,
+      "long_decode_tps": 56.73,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 88.27,
+      "used_vram_mib": 20192,
+      "free_vram_mib": 2372,
+      "available_ram_gib": 46.09,
+      "temperature_c": 77,
+      "minutes": 7.51,
+      "estimated_cu": 0.3415
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 262144,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 246524,
+      "output_tokens": 128,
+      "prefill_tps": 1183.458421191366,
+      "decode_tps": 63.725492655762416,
+      "prompt_ms": 208308.121,
+      "decode_ms": 1992.923,
+      "cached_tokens": 246651,
+      "elapsed_seconds": 210.4404177079996,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 246524,
+        "prompt_ms": 208308.121,
+        "prompt_per_token_ms": 0.8449811012315231,
+        "prompt_per_second": 1183.458421191366,
+        "predicted_n": 128,
+        "predicted_ms": 1992.923,
+        "predicted_per_token_ms": 15.692307086614173,
+        "predicted_per_second": 63.725492655762416,
+        "draft_n": 93,
+        "draft_n_accepted": 79
+      },
+      "truncated": false,
+      "submitted_tokens": 246524,
+      "answer": "\nREFERENCE_1 = ORCHID-1104D2885B\nREFERENCE_2 = ORCHID-1A813FB6BC\nREFERENCE_3 = ORCHID-1C85BE18D1\n\nThe three reference values are embedded in the document stream as IMPORTANT RECORD lines. They appear at specific positions: REFERENCE_1 after document record 0000780, REFERENCE_2 after document record 0003902, and REFERENCE_3 after document record 0007023. Each reference value",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-1104D2885B",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-1A813FB6BC",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-1C85BE18D1",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "Looking at the code:\n\n**settings.py:**\n- BASE_PRICE = 125\n- TAX_PERCENT = 18\n- DISCOUNT_PERCENT = 20\n- SHIPPING = 15\n\n**pricing.py - subtotal(3):**\n- amount = 125 * 3 = 375\n- return 375 * (100 - 20) / 100 = 375 * 80 / 100 = 300\n\n**checkout.py - total(3):**\n- discounted = 300\n- taxed = 300 * (100 + 18) / 100 = 300 * 118 / 100 = 354\n- return 354 + 15 = 369\n\n369",
+      "prompt_tokens": 236139,
+      "output_tokens": 190,
+      "elapsed_seconds": 204.3930623849992,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 236116
+    },
+    "long_decode": {
+      "prompt_tokens": 235969,
+      "output_tokens": 512,
+      "prefill_tps": 1201.2674058642358,
+      "decode_tps": 54.37587456305101,
+      "prompt_ms": 196433.366,
+      "decode_ms": 9397.55,
+      "cached_tokens": 236480,
+      "elapsed_seconds": 205.9623188429996,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 235969,
+        "prompt_ms": 196433.366,
+        "prompt_per_token_ms": 0.832454118973255,
+        "prompt_per_second": 1201.2674058642358,
+        "predicted_n": 512,
+        "predicted_ms": 9397.55,
+        "predicted_per_token_ms": 18.39050880626223,
+        "predicted_per_second": 54.37587456305101,
+        "draft_n": 425,
+        "draft_n_accepted": 297
+      },
+      "truncated": false,
+      "submitted_tokens": 235969
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 262144,
+      "kv": "q8_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 246524,
+      "decode_prompt_tokens": 235969,
+      "prefill_tps": 1183.46,
+      "long_decode_tps": 54.38,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 87.06,
+      "used_vram_mib": 21396,
+      "free_vram_mib": 1168,
+      "available_ram_gib": 46.0,
+      "temperature_c": 75,
+      "minutes": 10.56,
+      "estimated_cu": 0.4803
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 65536,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 61712,
+      "output_tokens": 128,
+      "prefill_tps": 1428.5679892988887,
+      "decode_tps": 70.8006832544677,
+      "prompt_ms": 43198.504,
+      "decode_ms": 1793.768,
+      "cached_tokens": 61839,
+      "elapsed_seconds": 45.02912143100002,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 61712,
+        "prompt_ms": 43198.504,
+        "prompt_per_token_ms": 0.7000016852476018,
+        "prompt_per_second": 1428.5679892988887,
+        "predicted_n": 128,
+        "predicted_ms": 1793.768,
+        "predicted_per_token_ms": 14.124157480314961,
+        "predicted_per_second": 70.8006832544677,
+        "draft_n": 98,
+        "draft_n_accepted": 77
+      },
+      "truncated": false,
+      "submitted_tokens": 61712,
+      "answer": "\nREFERENCE_1 = ORCHID-FD2DC66A4C\nREFERENCE_2 = ORCHID-688F2C6307\nREFERENCE_3 = ORCHID-736DD7258F\nThe three reference values are embedded in the document records at positions 0000194, 0000974, and 0001754 respectively. Each reference appears as a line reading \"IMPORTANT RECORD: REFERENCE_N = ORCHID-XXXXXXXXXX\" within the document record text. The exact values extracted",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-FD2DC66A4C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-688F2C6307",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-736DD7258F",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**132.0**\n\nHere's the step-by-step calculation:\n\n1. **`subtotal(3)`** (from `pricing.py`):\n   - `amount = BASE_PRICE * 3 = 125 * 3 = 375`\n   - `return 375 * (100 - 20) / 100 = 375 * 80 / 100 = 300.0`\n\n2. **`total(3)`** (from `checkout.py`):\n   - `discounted = subtotal(3) = 300.0`\n   - `taxed = 300.0 * (100 + 18) / 100 = 300.0 * 118 / 100 = 354.0`\n   - `return 354.0 + SHIPPING = 354.0 + 15 = 369.0`\n\n**369.0**",
+      "prompt_tokens": 59191,
+      "output_tokens": 234,
+      "elapsed_seconds": 45.06858887999988,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 59168
+    },
+    "long_decode": {
+      "prompt_tokens": 59022,
+      "output_tokens": 512,
+      "prefill_tps": 1466.3519772932334,
+      "decode_tps": 61.32648588914764,
+      "prompt_ms": 40250.909,
+      "decode_ms": 8332.452,
+      "cached_tokens": 59533,
+      "elapsed_seconds": 48.61888667600033,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59022,
+        "prompt_ms": 40250.909,
+        "prompt_per_token_ms": 0.6819645047609366,
+        "prompt_per_second": 1466.3519772932334,
+        "predicted_n": 512,
+        "predicted_ms": 8332.452,
+        "predicted_per_token_ms": 16.30616829745597,
+        "predicted_per_second": 61.32648588914764,
+        "draft_n": 422,
+        "draft_n_accepted": 299
+      },
+      "truncated": false,
+      "submitted_tokens": 59022
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 65536,
+      "kv": "q4_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 61712,
+      "decode_prompt_tokens": 59022,
+      "prefill_tps": 1428.57,
+      "long_decode_tps": 61.33,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 79.89,
+      "used_vram_mib": 17408,
+      "free_vram_mib": 5156,
+      "available_ram_gib": 46.28,
+      "temperature_c": 77,
+      "minutes": 2.51,
+      "estimated_cu": 0.1143
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 98304,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 92513,
+      "output_tokens": 43,
+      "prefill_tps": 1385.3070008653733,
+      "decode_tps": 82.01651265788179,
+      "prompt_ms": 66781.587,
+      "decode_ms": 512.092,
+      "cached_tokens": 92555,
+      "elapsed_seconds": 67.35076875300001,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 92513,
+        "prompt_ms": 66781.587,
+        "prompt_per_token_ms": 0.7218616518759525,
+        "prompt_per_second": 1385.3070008653733,
+        "predicted_n": 43,
+        "predicted_ms": 512.092,
+        "predicted_per_token_ms": 12.192666666666666,
+        "predicted_per_second": 82.01651265788179,
+        "draft_n": 30,
+        "draft_n_accepted": 27
+      },
+      "truncated": false,
+      "submitted_tokens": 92513,
+      "answer": "\nORCHID-77C4AA8D9D\nORCHID-6C3CE9511B\nORCHID-CFAE3B3115\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-77C4AA8D9D",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-6C3CE9511B",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-CFAE3B3115",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "118.5",
+      "prompt_tokens": 88682,
+      "output_tokens": 6,
+      "elapsed_seconds": 65.56449948500085,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 88659
+    },
+    "long_decode": {
+      "prompt_tokens": 88513,
+      "output_tokens": 512,
+      "prefill_tps": 1406.9087831541615,
+      "decode_tps": 64.7808139259227,
+      "prompt_ms": 62913.105,
+      "decode_ms": 7888.138,
+      "cached_tokens": 89024,
+      "elapsed_seconds": 70.86331984699973,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 88513,
+        "prompt_ms": 62913.105,
+        "prompt_per_token_ms": 0.7107781342853593,
+        "prompt_per_second": 1406.9087831541615,
+        "predicted_n": 512,
+        "predicted_ms": 7888.138,
+        "predicted_per_token_ms": 15.43666927592955,
+        "predicted_per_second": 64.7808139259227,
+        "draft_n": 405,
+        "draft_n_accepted": 308
+      },
+      "truncated": false,
+      "submitted_tokens": 88513
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 98304,
+      "kv": "q4_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 92513,
+      "decode_prompt_tokens": 88513,
+      "prefill_tps": 1385.31,
+      "long_decode_tps": 64.78,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 85.31,
+      "used_vram_mib": 17790,
+      "free_vram_mib": 4774,
+      "available_ram_gib": 46.23,
+      "temperature_c": 75,
+      "minutes": 3.6,
+      "estimated_cu": 0.1638
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 131072,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 123316,
+      "output_tokens": 128,
+      "prefill_tps": 1348.5714455689415,
+      "decode_tps": 78.89458130894187,
+      "prompt_ms": 91441.948,
+      "decode_ms": 1609.743,
+      "cached_tokens": 123443,
+      "elapsed_seconds": 93.1383822860007,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123316,
+        "prompt_ms": 91441.948,
+        "prompt_per_token_ms": 0.7415254143825619,
+        "prompt_per_second": 1348.5714455689415,
+        "predicted_n": 128,
+        "predicted_ms": 1609.743,
+        "predicted_per_token_ms": 12.675141732283464,
+        "predicted_per_second": 78.89458130894187,
+        "draft_n": 92,
+        "draft_n_accepted": 81
+      },
+      "truncated": false,
+      "submitted_tokens": 123316,
+      "answer": "\nREFERENCE_1 = ORCHID-912285EB3C\nREFERENCE_2 = ORCHID-508124A897\nREFERENCE_3 = ORCHID-17EFE6B981\nThe three reference values are embedded in the document stream as explicit markers. They appear in the following order:\n1. REFERENCE_1 = ORCHID-912285EB3C\n2. REFERENCE_2 = ORCHID-508124A897\n3. REFERENCE_3 = OR",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-912285EB3C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-508124A897",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-17EFE6B981",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**130.5**\n\nWorking:\n- `subtotal(3)` = 125 × 3 × (100 − 20)/100 = 375 × 0.8 = **300.0**\n- `taxed` = 300.0 × (100 + 18)/100 = 300.0 × 1.18 = **354.0**\n- `total(3)` = 354.0 + 15 = **130.5**",
+      "prompt_tokens": 118174,
+      "output_tokens": 130,
+      "elapsed_seconds": 90.8952277440003,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 118151
+    },
+    "long_decode": {
+      "prompt_tokens": 118004,
+      "output_tokens": 512,
+      "prefill_tps": 1374.1840171023748,
+      "decode_tps": 55.52592120600128,
+      "prompt_ms": 85872.051,
+      "decode_ms": 9202.909,
+      "cached_tokens": 118515,
+      "elapsed_seconds": 95.14385532399865,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 118004,
+        "prompt_ms": 85872.051,
+        "prompt_per_token_ms": 0.7277045778109217,
+        "prompt_per_second": 1374.1840171023748,
+        "predicted_n": 512,
+        "predicted_ms": 9202.909,
+        "predicted_per_token_ms": 18.009606653620352,
+        "predicted_per_second": 55.52592120600128,
+        "draft_n": 451,
+        "draft_n_accepted": 285
+      },
+      "truncated": false,
+      "submitted_tokens": 118004
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 131072,
+      "kv": "q4_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 123316,
+      "decode_prompt_tokens": 118004,
+      "prefill_tps": 1348.57,
+      "long_decode_tps": 55.53,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 84.6,
+      "used_vram_mib": 18192,
+      "free_vram_mib": 4372,
+      "available_ram_gib": 46.2,
+      "temperature_c": 76,
+      "minutes": 4.86,
+      "estimated_cu": 0.221
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 196608,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 184918,
+      "output_tokens": 41,
+      "prefill_tps": 1264.9830749221283,
+      "decode_tps": 80.33451291176459,
+      "prompt_ms": 146182.193,
+      "decode_ms": 497.918,
+      "cached_tokens": 184958,
+      "elapsed_seconds": 146.78582376600025,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 184918,
+        "prompt_ms": 146182.193,
+        "prompt_per_token_ms": 0.790524410819931,
+        "prompt_per_second": 1264.9830749221283,
+        "predicted_n": 41,
+        "predicted_ms": 497.918,
+        "predicted_per_token_ms": 12.44795,
+        "predicted_per_second": 80.33451291176459,
+        "draft_n": 28,
+        "draft_n_accepted": 26
+      },
+      "truncated": false,
+      "submitted_tokens": 184918,
+      "answer": " ORCHID-1CB19EDEAB, ORCHID-52B3672F80, ORCHID-0784E9F6CD\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-1CB19EDEAB",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-52B3672F80",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-0784E9F6CD",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "235.0",
+      "prompt_tokens": 177156,
+      "output_tokens": 6,
+      "elapsed_seconds": 141.85183109800164,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 177133
+    },
+    "long_decode": {
+      "prompt_tokens": 176987,
+      "output_tokens": 512,
+      "prefill_tps": 1282.4014648621946,
+      "decode_tps": 67.72560711831916,
+      "prompt_ms": 138012.163,
+      "decode_ms": 7545.152,
+      "cached_tokens": 177498,
+      "elapsed_seconds": 145.65908945900082,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 176987,
+        "prompt_ms": 138012.163,
+        "prompt_per_token_ms": 0.7797870069553131,
+        "prompt_per_second": 1282.4014648621946,
+        "predicted_n": 512,
+        "predicted_ms": 7545.152,
+        "predicted_per_token_ms": 14.765463796477496,
+        "predicted_per_second": 67.72560711831916,
+        "draft_n": 388,
+        "draft_n_accepted": 317
+      },
+      "truncated": false,
+      "submitted_tokens": 176987
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 196608,
+      "kv": "q4_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 184918,
+      "decode_prompt_tokens": 176987,
+      "prefill_tps": 1264.98,
+      "long_decode_tps": 67.73,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 85.17,
+      "used_vram_mib": 18992,
+      "free_vram_mib": 3572,
+      "available_ram_gib": 46.09,
+      "temperature_c": 76,
+      "minutes": 7.44,
+      "estimated_cu": 0.3387
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 262144,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 246524,
+      "output_tokens": 128,
+      "prefill_tps": 1201.0979412242718,
+      "decode_tps": 60.59906228915582,
+      "prompt_ms": 205248.874,
+      "decode_ms": 2095.742,
+      "cached_tokens": 246651,
+      "elapsed_seconds": 207.48173330499958,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 246524,
+        "prompt_ms": 205248.874,
+        "prompt_per_token_ms": 0.832571571124921,
+        "prompt_per_second": 1201.0979412242718,
+        "predicted_n": 128,
+        "predicted_ms": 2095.742,
+        "predicted_per_token_ms": 16.501905511811024,
+        "predicted_per_second": 60.59906228915582,
+        "draft_n": 98,
+        "draft_n_accepted": 78
+      },
+      "truncated": false,
+      "submitted_tokens": 246524,
+      "answer": " ORCHID-1104D2885B, ORCHID-1A813FB6BC, ORCHID-1C85BE18D1.\n\nThe task is to find three reference values embedded in a large collection of document records. Each reference value is marked with \"IMPORTANT RECORD: REFERENCE_N = ...\" and is inserted between document records. I need to locate all three and return them in order.\n\nFrom the collection, I can see:\n- REFERENCE_1 = ORCHID-1104D2885B (appears between",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-1104D2885B",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-1A813FB6BC",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-1C85BE18D1",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**130.0**\n\nWorking through the code:\n\n1. `subtotal(3)` = 125 × 3 × (100 − 20) / 100 = 375 × 0.8 = **300.0**\n2. `taxed` = 300.0 × (100 + 18) / 100 = 300.0 × 1.18 = **354.0**\n3. `total(3)` = 354.0 + 15 = **369.0**\n\nWait — let me recheck: 354.0 + 15 = **369.0**\n\n**369.0**",
+      "prompt_tokens": 236139,
+      "output_tokens": 174,
+      "elapsed_seconds": 201.62895948799996,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 236116
+    },
+    "long_decode": {
+      "prompt_tokens": 235969,
+      "output_tokens": 512,
+      "prefill_tps": 1216.792038494457,
+      "decode_tps": 58.190818969159324,
+      "prompt_ms": 193927.14,
+      "decode_ms": 8781.454,
+      "cached_tokens": 236480,
+      "elapsed_seconds": 202.84522414999992,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 235969,
+        "prompt_ms": 193927.14,
+        "prompt_per_token_ms": 0.8218331221474008,
+        "prompt_per_second": 1216.792038494457,
+        "predicted_n": 512,
+        "predicted_ms": 8781.454,
+        "predicted_per_token_ms": 17.184841487279844,
+        "predicted_per_second": 58.190818969159324,
+        "draft_n": 426,
+        "draft_n_accepted": 298
+      },
+      "truncated": false,
+      "submitted_tokens": 235969
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 262144,
+      "kv": "q4_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 246524,
+      "decode_prompt_tokens": 235969,
+      "prefill_tps": 1201.1,
+      "long_decode_tps": 58.19,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 85.26,
+      "used_vram_mib": 19796,
+      "free_vram_mib": 2768,
+      "available_ram_gib": 46.03,
+      "temperature_c": 76,
+      "minutes": 10.41,
+      "estimated_cu": 0.4734
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 65536,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 61712,
+      "output_tokens": 90,
+      "prefill_tps": 1424.7981462847865,
+      "decode_tps": 59.42314150786556,
+      "prompt_ms": 43312.802,
+      "decode_ms": 1497.733,
+      "cached_tokens": 61801,
+      "elapsed_seconds": 44.84739801399883,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 61712,
+        "prompt_ms": 43312.802,
+        "prompt_per_token_ms": 0.7018538047705472,
+        "prompt_per_second": 1424.7981462847865,
+        "predicted_n": 90,
+        "predicted_ms": 1497.733,
+        "predicted_per_token_ms": 16.828460674157302,
+        "predicted_per_second": 59.42314150786556,
+        "draft_n": 70,
+        "draft_n_accepted": 54
+      },
+      "truncated": false,
+      "submitted_tokens": 61712,
+      "answer": "\nREFERENCE_1 = ORCHID-FD2DC66A4C\nREFERENCE_2 = ORCHID-688F2C6307\nREFERENCE_3 = ORCHID-736DD7258F\nThe three values are embedded in the document records at the positions marked IMPORTANT RECORD. They are not part of the normal document content and should be extracted exactly as written.\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-FD2DC66A4C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-688F2C6307",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-736DD7258F",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**132.0**",
+      "prompt_tokens": 59191,
+      "output_tokens": 8,
+      "elapsed_seconds": 42.467792286000986,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 59168
+    },
+    "long_decode": {
+      "prompt_tokens": 59022,
+      "output_tokens": 512,
+      "prefill_tps": 1466.8532106705854,
+      "decode_tps": 77.80308450404644,
+      "prompt_ms": 40237.155,
+      "decode_ms": 6567.863,
+      "cached_tokens": 59533,
+      "elapsed_seconds": 46.84040122999977,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59022,
+        "prompt_ms": 40237.155,
+        "prompt_per_token_ms": 0.681731473010064,
+        "prompt_per_second": 1466.8532106705854,
+        "predicted_n": 512,
+        "predicted_ms": 6567.863,
+        "predicted_per_token_ms": 12.852960861056753,
+        "predicted_per_second": 77.80308450404644,
+        "draft_n": 346,
+        "draft_n_accepted": 338
+      },
+      "truncated": false,
+      "submitted_tokens": 59022
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 65536,
+      "kv": "q4_1",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 61712,
+      "decode_prompt_tokens": 59022,
+      "prefill_tps": 1424.8,
+      "long_decode_tps": 77.8,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 79.63,
+      "used_vram_mib": 17456,
+      "free_vram_mib": 5108,
+      "available_ram_gib": 46.29,
+      "temperature_c": 76,
+      "minutes": 2.44,
+      "estimated_cu": 0.1108
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 98304,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 92513,
+      "output_tokens": 42,
+      "prefill_tps": 1392.6371489350263,
+      "decode_tps": 67.98243068693759,
+      "prompt_ms": 66430.082,
+      "decode_ms": 603.097,
+      "cached_tokens": 92554,
+      "elapsed_seconds": 67.09021088000009,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 92513,
+        "prompt_ms": 66430.082,
+        "prompt_per_token_ms": 0.7180621318085025,
+        "prompt_per_second": 1392.6371489350263,
+        "predicted_n": 42,
+        "predicted_ms": 603.097,
+        "predicted_per_token_ms": 14.709682926829268,
+        "predicted_per_second": 67.98243068693759,
+        "draft_n": 28,
+        "draft_n_accepted": 27
+      },
+      "truncated": false,
+      "submitted_tokens": 92513,
+      "answer": " ORCHID-77C4AA8D9D, ORCHID-6C3CE9511B, ORCHID-CFAE3B3115\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-77C4AA8D9D",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-6C3CE9511B",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-CFAE3B3115",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "132.0",
+      "prompt_tokens": 88682,
+      "output_tokens": 6,
+      "elapsed_seconds": 65.31697856699975,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 88659
+    },
+    "long_decode": {
+      "prompt_tokens": 88513,
+      "output_tokens": 512,
+      "prefill_tps": 1414.8620473937626,
+      "decode_tps": 53.74778237806905,
+      "prompt_ms": 62559.456,
+      "decode_ms": 9507.369,
+      "cached_tokens": 89024,
+      "elapsed_seconds": 72.12012544600111,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 88513,
+        "prompt_ms": 62559.456,
+        "prompt_per_token_ms": 0.7067826872888728,
+        "prompt_per_second": 1414.8620473937626,
+        "predicted_n": 512,
+        "predicted_ms": 9507.369,
+        "predicted_per_token_ms": 18.60541878669276,
+        "predicted_per_second": 53.74778237806905,
+        "draft_n": 409,
+        "draft_n_accepted": 306
+      },
+      "truncated": false,
+      "submitted_tokens": 88513
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 98304,
+      "kv": "q4_1",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 92513,
+      "decode_prompt_tokens": 88513,
+      "prefill_tps": 1392.64,
+      "long_decode_tps": 53.75,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 82.35,
+      "used_vram_mib": 17864,
+      "free_vram_mib": 4700,
+      "available_ram_gib": 46.26,
+      "temperature_c": 76,
+      "minutes": 3.61,
+      "estimated_cu": 0.1643
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 131072,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 123316,
+      "output_tokens": 128,
+      "prefill_tps": 1347.2203496565355,
+      "decode_tps": 54.72604658177666,
+      "prompt_ms": 91533.653,
+      "decode_ms": 2320.65,
+      "cached_tokens": 123443,
+      "elapsed_seconds": 93.92445613100062,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123316,
+        "prompt_ms": 91533.653,
+        "prompt_per_token_ms": 0.7422690729507931,
+        "prompt_per_second": 1347.2203496565355,
+        "predicted_n": 128,
+        "predicted_ms": 2320.65,
+        "predicted_per_token_ms": 18.272834645669292,
+        "predicted_per_second": 54.72604658177666,
+        "draft_n": 94,
+        "draft_n_accepted": 80
+      },
+      "truncated": false,
+      "submitted_tokens": 123316,
+      "answer": "\nREFERENCE_1 = ORCHID-912285EB3C\nREFERENCE_2 = ORCHID-508124A897\nREFERENCE_3 = ORCHID-17EFE6B981\n\nThe three reference values are embedded in the document stream as standalone lines, each prefixed with \"IMPORTANT RECORD:\". They appear at the following positions:\n\nREFERENCE_1 = ORCHID-912285EB3C — appears between document record 0000389 and document record 0000390.\n\nREFERENCE",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-912285EB3C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-508124A897",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-17EFE6B981",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "141.0",
+      "prompt_tokens": 118174,
+      "output_tokens": 6,
+      "elapsed_seconds": 89.48915610199947,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 118151
+    },
+    "long_decode": {
+      "prompt_tokens": 118004,
+      "output_tokens": 512,
+      "prefill_tps": 1377.9470690552982,
+      "decode_tps": 50.48470254235429,
+      "prompt_ms": 85637.542,
+      "decode_ms": 10121.878,
+      "cached_tokens": 118515,
+      "elapsed_seconds": 95.82736686600038,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 118004,
+        "prompt_ms": 85637.542,
+        "prompt_per_token_ms": 0.7257172807701434,
+        "prompt_per_second": 1377.9470690552982,
+        "predicted_n": 512,
+        "predicted_ms": 10121.878,
+        "predicted_per_token_ms": 19.807980430528378,
+        "predicted_per_second": 50.48470254235429,
+        "draft_n": 409,
+        "draft_n_accepted": 306
+      },
+      "truncated": false,
+      "submitted_tokens": 118004
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 131072,
+      "kv": "q4_1",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 123316,
+      "decode_prompt_tokens": 118004,
+      "prefill_tps": 1347.22,
+      "long_decode_tps": 50.48,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 82.49,
+      "used_vram_mib": 18290,
+      "free_vram_mib": 4274,
+      "available_ram_gib": 46.22,
+      "temperature_c": 76,
+      "minutes": 4.86,
+      "estimated_cu": 0.2209
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 196608,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 184918,
+      "output_tokens": 128,
+      "prefill_tps": 1273.8153855486232,
+      "decode_tps": 42.88208103025044,
+      "prompt_ms": 145168.603,
+      "decode_ms": 2961.61,
+      "cached_tokens": 185045,
+      "elapsed_seconds": 148.2362087799993,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 184918,
+        "prompt_ms": 145168.603,
+        "prompt_per_token_ms": 0.785043116408354,
+        "prompt_per_second": 1273.8153855486232,
+        "predicted_n": 128,
+        "predicted_ms": 2961.61,
+        "predicted_per_token_ms": 23.31976377952756,
+        "predicted_per_second": 42.88208103025044,
+        "draft_n": 99,
+        "draft_n_accepted": 76
+      },
+      "truncated": false,
+      "submitted_tokens": 184918,
+      "answer": " ORCHID-1CB19EDEAB, ORCHID-52B3672F80, ORCHID-0784E9F6CD\nThe three reference values are:\nORCHID-1CB19EDEAB\nORCHID-52B3672F80\nORCHID-0784E9F6CD\nThey appear in document records 0000585, 0002926, and 0005267 respectively. Each is embedded mid-record, breaking",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-1CB19EDEAB",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-52B3672F80",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-0784E9F6CD",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "215.0",
+      "prompt_tokens": 177156,
+      "output_tokens": 6,
+      "elapsed_seconds": 140.91097952699965,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 177133
+    },
+    "long_decode": {
+      "prompt_tokens": 176987,
+      "output_tokens": 512,
+      "prefill_tps": 1293.9482508138983,
+      "decode_tps": 42.12362765384006,
+      "prompt_ms": 136780.586,
+      "decode_ms": 12130.959,
+      "cached_tokens": 177498,
+      "elapsed_seconds": 149.0136268290007,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 176987,
+        "prompt_ms": 136780.586,
+        "prompt_per_token_ms": 0.7728284337267709,
+        "prompt_per_second": 1293.9482508138983,
+        "predicted_n": 512,
+        "predicted_ms": 12130.959,
+        "predicted_per_token_ms": 23.739645792563604,
+        "predicted_per_second": 42.12362765384006,
+        "draft_n": 406,
+        "draft_n_accepted": 307
+      },
+      "truncated": false,
+      "submitted_tokens": 176987
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 196608,
+      "kv": "q4_1",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 184918,
+      "decode_prompt_tokens": 176987,
+      "prefill_tps": 1273.82,
+      "long_decode_tps": 42.12,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 82.1,
+      "used_vram_mib": 19140,
+      "free_vram_mib": 3424,
+      "available_ram_gib": 46.11,
+      "temperature_c": 76,
+      "minutes": 7.51,
+      "estimated_cu": 0.3417
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 262144,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 246524,
+      "output_tokens": 128,
+      "prefill_tps": 1197.0791974591177,
+      "decode_tps": 37.67658302465235,
+      "prompt_ms": 205937.92,
+      "decode_ms": 3370.794,
+      "cached_tokens": 246651,
+      "elapsed_seconds": 209.4463729900017,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 246524,
+        "prompt_ms": 205937.92,
+        "prompt_per_token_ms": 0.8353666174490111,
+        "prompt_per_second": 1197.0791974591177,
+        "predicted_n": 128,
+        "predicted_ms": 3370.794,
+        "predicted_per_token_ms": 26.541685039370076,
+        "predicted_per_second": 37.67658302465235,
+        "draft_n": 99,
+        "draft_n_accepted": 77
+      },
+      "truncated": false,
+      "submitted_tokens": 246524,
+      "answer": "\nREFERENCE_1 = ORCHID-1104D2885B\nREFERENCE_2 = ORCHID-1A813FB6BC\nREFERENCE_3 = ORCHID-1C85BE18D1\n\nThe task is to identify three reference values embedded in a large collection of document records. The records are numbered sequentially from 0000000 through 0007803, each containing a description and a revision number. The references are marked with the pattern \"IMPORTANT RECORD: REFERENCE_N = ORCHID-XXXXXXXXXX\" and",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-1104D2885B",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-1A813FB6BC",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-1C85BE18D1",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "130.0",
+      "prompt_tokens": 236139,
+      "output_tokens": 6,
+      "elapsed_seconds": 199.83327291700334,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 236116
+    },
+    "long_decode": {
+      "prompt_tokens": 235969,
+      "output_tokens": 512,
+      "prefill_tps": 1213.797901098585,
+      "decode_tps": 39.03762998346669,
+      "prompt_ms": 194405.51,
+      "decode_ms": 13089.934,
+      "cached_tokens": 236480,
+      "elapsed_seconds": 207.6295958180017,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 235969,
+        "prompt_ms": 194405.51,
+        "prompt_per_token_ms": 0.8238603799651649,
+        "prompt_per_second": 1213.797901098585,
+        "predicted_n": 512,
+        "predicted_ms": 13089.934,
+        "predicted_per_token_ms": 25.616309197651663,
+        "predicted_per_second": 39.03762998346669,
+        "draft_n": 395,
+        "draft_n_accepted": 312
+      },
+      "truncated": false,
+      "submitted_tokens": 235969
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 262144,
+      "kv": "q4_1",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 246524,
+      "decode_prompt_tokens": 235969,
+      "prefill_tps": 1197.08,
+      "long_decode_tps": 39.04,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 81.83,
+      "used_vram_mib": 19994,
+      "free_vram_mib": 2570,
+      "available_ram_gib": 46.03,
+      "temperature_c": 76,
+      "minutes": 10.49,
+      "estimated_cu": 0.4774
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 65536,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 61712,
+      "output_tokens": 128,
+      "prefill_tps": 1456.6736600157856,
+      "decode_tps": 84.6644653905665,
+      "prompt_ms": 42365.014,
+      "decode_ms": 1500.039,
+      "cached_tokens": 61839,
+      "elapsed_seconds": 43.902351207998436,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 61712,
+        "prompt_ms": 42365.014,
+        "prompt_per_token_ms": 0.6864955600207415,
+        "prompt_per_second": 1456.6736600157856,
+        "predicted_n": 128,
+        "predicted_ms": 1500.039,
+        "predicted_per_token_ms": 11.811330708661417,
+        "predicted_per_second": 84.6644653905665,
+        "draft_n": 92,
+        "draft_n_accepted": 80
+      },
+      "truncated": false,
+      "submitted_tokens": 61712,
+      "answer": "\nREFERENCE_1 = ORCHID-FD2DC66A4C\nREFERENCE_2 = ORCHID-688F2C6307\nREFERENCE_3 = ORCHID-736DD7258F\n\nThe three reference values are:\n1. ORCHID-FD2DC66A4C\n2. ORCHID-688F2C6307\n3. ORCHID-736DD7258F\n\nThey appear embedded in the document records at the following locations:\n- REFERENCE_1",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-FD2DC66A4C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-688F2C6307",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-736DD7258F",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**130.5**",
+      "prompt_tokens": 59191,
+      "output_tokens": 8,
+      "elapsed_seconds": 41.508172837999155,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 59168
+    },
+    "long_decode": {
+      "prompt_tokens": 59022,
+      "output_tokens": 512,
+      "prefill_tps": 1498.0510640434218,
+      "decode_tps": 88.22046207150278,
+      "prompt_ms": 39399.191,
+      "decode_ms": 5792.307,
+      "cached_tokens": 59533,
+      "elapsed_seconds": 45.22731278900028,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59022,
+        "prompt_ms": 39399.191,
+        "prompt_per_token_ms": 0.6675339873267595,
+        "prompt_per_second": 1498.0510640434218,
+        "predicted_n": 512,
+        "predicted_ms": 5792.307,
+        "predicted_per_token_ms": 11.335238747553815,
+        "predicted_per_second": 88.22046207150278,
+        "draft_n": 358,
+        "draft_n_accepted": 332
+      },
+      "truncated": false,
+      "submitted_tokens": 59022
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 65536,
+      "kv": "f16",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 61712,
+      "decode_prompt_tokens": 59022,
+      "prefill_tps": 1456.67,
+      "long_decode_tps": 88.22,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 86.85,
+      "used_vram_mib": 18418,
+      "free_vram_mib": 4146,
+      "available_ram_gib": 46.28,
+      "temperature_c": 77,
+      "minutes": 2.38,
+      "estimated_cu": 0.1081
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 98304,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 92513,
+      "output_tokens": 42,
+      "prefill_tps": 1432.9413408370701,
+      "decode_tps": 90.8998195306022,
+      "prompt_ms": 64561.61,
+      "decode_ms": 451.046,
+      "cached_tokens": 92554,
+      "elapsed_seconds": 65.06717649500206,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 92513,
+        "prompt_ms": 64561.61,
+        "prompt_per_token_ms": 0.6978652729886611,
+        "prompt_per_second": 1432.9413408370701,
+        "predicted_n": 42,
+        "predicted_ms": 451.046,
+        "predicted_per_token_ms": 11.001121951219512,
+        "predicted_per_second": 90.8998195306022,
+        "draft_n": 28,
+        "draft_n_accepted": 27
+      },
+      "truncated": false,
+      "submitted_tokens": 92513,
+      "answer": " ORCHID-77C4AA8D9D, ORCHID-6C3CE9511B, ORCHID-CFAE3B3115\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-77C4AA8D9D",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-6C3CE9511B",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-CFAE3B3115",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**129.0**",
+      "prompt_tokens": 88682,
+      "output_tokens": 8,
+      "elapsed_seconds": 63.572173622000264,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 88659
+    },
+    "long_decode": {
+      "prompt_tokens": 88513,
+      "output_tokens": 512,
+      "prefill_tps": 1456.1796179371495,
+      "decode_tps": 76.84586088793813,
+      "prompt_ms": 60784.397,
+      "decode_ms": 6649.675,
+      "cached_tokens": 89024,
+      "elapsed_seconds": 67.48697068000183,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 88513,
+        "prompt_ms": 60784.397,
+        "prompt_per_token_ms": 0.6867284692644018,
+        "prompt_per_second": 1456.1796179371495,
+        "predicted_n": 512,
+        "predicted_ms": 6649.675,
+        "predicted_per_token_ms": 13.013062622309198,
+        "predicted_per_second": 76.84586088793813,
+        "draft_n": 404,
+        "draft_n_accepted": 308
+      },
+      "truncated": false,
+      "submitted_tokens": 88513
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 98304,
+      "kv": "f16",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 92513,
+      "decode_prompt_tokens": 88513,
+      "prefill_tps": 1432.94,
+      "long_decode_tps": 76.85,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 88.33,
+      "used_vram_mib": 19360,
+      "free_vram_mib": 3204,
+      "available_ram_gib": 46.27,
+      "temperature_c": 76,
+      "minutes": 3.47,
+      "estimated_cu": 0.1578
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 131072,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 123316,
+      "output_tokens": 128,
+      "prefill_tps": 1399.0408136428193,
+      "decode_tps": 72.49806053416799,
+      "prompt_ms": 88143.247,
+      "decode_ms": 1751.771,
+      "cached_tokens": 123443,
+      "elapsed_seconds": 89.96535544899962,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123316,
+        "prompt_ms": 88143.247,
+        "prompt_per_token_ms": 0.7147754306010574,
+        "prompt_per_second": 1399.0408136428193,
+        "predicted_n": 128,
+        "predicted_ms": 1751.771,
+        "predicted_per_token_ms": 13.793472440944882,
+        "predicted_per_second": 72.49806053416799,
+        "draft_n": 94,
+        "draft_n_accepted": 79
+      },
+      "truncated": false,
+      "submitted_tokens": 123316,
+      "answer": "\nREFERENCE_1 = ORCHID-912285EB3C\nREFERENCE_2 = ORCHID-508124A897\nREFERENCE_3 = ORCHID-17EFE6B981\nThe three reference values are embedded in the record stream as standalone lines. They are not document records and do not follow the document record format. The task is to extract them in the order they appear.\n\nThe reference lines are:\n- IMPORTANT RECORD: REFERENCE_1 = ORCHID-912285EB3C\n- IMPORTANT RECORD",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-912285EB3C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-508124A897",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-17EFE6B981",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "## Result: **495.0**\n\n### Step-by-step calculation\n\n**`settings.py`** defines:\n- `BASE_PRICE = 125`\n- `TAX_PERCENT = 18`\n- `DISCOUNT_PERCENT = 20`\n- `SHIPPING = 15`\n\n**`pricing.py` → `subtotal(3)`:**\n```\namount = 125 * 3 = 375\nreturn 375 * (100 - 20) / 100 = 375 * 80 / 100 = 300.0\n```\n\n**`checkout.py` → `total(3)`:**\n```\ndiscounted = 300.0\ntaxed = 300.0 * (100 + 18) / 100 = 300.0 * 118 / 100 = 354.0\nreturn 354.0 + 15 = 369.0\n```\n\n**`total(3)` = 369.0**",
+      "prompt_tokens": 118174,
+      "output_tokens": 255,
+      "elapsed_seconds": 89.5533862250013,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 118151
+    },
+    "long_decode": {
+      "prompt_tokens": 118004,
+      "output_tokens": 512,
+      "prefill_tps": 1428.0147464389818,
+      "decode_tps": 62.72831079656116,
+      "prompt_ms": 82635.001,
+      "decode_ms": 8146.242,
+      "cached_tokens": 118515,
+      "elapsed_seconds": 90.84938070499993,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 118004,
+        "prompt_ms": 82635.001,
+        "prompt_per_token_ms": 0.7002728805803193,
+        "prompt_per_second": 1428.0147464389818,
+        "predicted_n": 512,
+        "predicted_ms": 8146.242,
+        "predicted_per_token_ms": 15.94176516634051,
+        "predicted_per_second": 62.72831079656116,
+        "draft_n": 450,
+        "draft_n_accepted": 286
+      },
+      "truncated": false,
+      "submitted_tokens": 118004
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ3_XXS",
+      "context": 131072,
+      "kv": "f16",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 123316,
+      "decode_prompt_tokens": 118004,
+      "prefill_tps": 1399.04,
+      "long_decode_tps": 62.73,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 88.26,
+      "used_vram_mib": 20290,
+      "free_vram_mib": 2274,
+      "available_ram_gib": 46.21,
+      "temperature_c": 77,
+      "minutes": 4.71,
+      "estimated_cu": 0.2142
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 196608,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "status": "insufficient_headroom",
+    "gpu": {
+      "name": "NVIDIA L4",
+      "total_mib": 23034,
+      "used_mib": 22128,
+      "free_mib": 436,
+      "utilization_pct": 80,
+      "temperature_c": 73
+    }
+  },
+  {
+    "model": "UD-IQ3_XXS",
+    "context": 262144,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "status": "oom"
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 65536,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 61712,
+      "output_tokens": 128,
+      "prefill_tps": 1408.2588246086566,
+      "decode_tps": 88.65254415350432,
+      "prompt_ms": 43821.49,
+      "decode_ms": 1432.559,
+      "cached_tokens": 61839,
+      "elapsed_seconds": 45.29107749600007,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 61712,
+        "prompt_ms": 43821.49,
+        "prompt_per_token_ms": 0.7100967396940627,
+        "prompt_per_second": 1408.2588246086566,
+        "predicted_n": 128,
+        "predicted_ms": 1432.559,
+        "predicted_per_token_ms": 11.279992125984252,
+        "predicted_per_second": 88.65254415350432,
+        "draft_n": 86,
+        "draft_n_accepted": 84
+      },
+      "truncated": false,
+      "submitted_tokens": 61712,
+      "answer": "\nREFERENCE_1 = ORCHID-FD2DC66A4C\nREFERENCE_2 = ORCHID-688F2C6307\nREFERENCE_3 = ORCHID-736DD7258F\nREFERENCE_1 = ORCHID-FD2DC66A4C\nREFERENCE_2 = ORCHID-688F2C6307\nREFERENCE_3 = ORCHID-736DD7258F\nREFERENCE_1 = ORCHID-FD2DC66A4C\nREFERENCE_",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-FD2DC66A4C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-688F2C6307",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-736DD7258F",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**522**",
+      "prompt_tokens": 59191,
+      "output_tokens": 6,
+      "elapsed_seconds": 40.201670435999404,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 59168
+    },
+    "long_decode": {
+      "prompt_tokens": 59022,
+      "output_tokens": 512,
+      "prefill_tps": 1565.0329084615375,
+      "decode_tps": 52.754121299584874,
+      "prompt_ms": 37712.945,
+      "decode_ms": 9686.447,
+      "cached_tokens": 59533,
+      "elapsed_seconds": 47.43546871899889,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59022,
+        "prompt_ms": 37712.945,
+        "prompt_per_token_ms": 0.6389641997899088,
+        "prompt_per_second": 1565.0329084615375,
+        "predicted_n": 512,
+        "predicted_ms": 9686.447,
+        "predicted_per_token_ms": 18.95586497064579,
+        "predicted_per_second": 52.754121299584874,
+        "draft_n": 416,
+        "draft_n_accepted": 302
+      },
+      "truncated": false,
+      "submitted_tokens": 59022
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 65536,
+      "kv": "q8_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 61712,
+      "decode_prompt_tokens": 59022,
+      "prefill_tps": 1408.26,
+      "long_decode_tps": 52.75,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 55.85,
+      "used_vram_mib": 20894,
+      "free_vram_mib": 1670,
+      "available_ram_gib": 46.29,
+      "temperature_c": 77,
+      "minutes": 2.42,
+      "estimated_cu": 0.1101
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 98304,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 92513,
+      "output_tokens": 128,
+      "prefill_tps": 1487.3989432333815,
+      "decode_tps": 53.601583230385934,
+      "prompt_ms": 62197.839,
+      "decode_ms": 2369.333,
+      "cached_tokens": 92640,
+      "elapsed_seconds": 64.62210967500141,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 92513,
+        "prompt_ms": 62197.839,
+        "prompt_per_token_ms": 0.6723145828153881,
+        "prompt_per_second": 1487.3989432333815,
+        "predicted_n": 128,
+        "predicted_ms": 2369.333,
+        "predicted_per_token_ms": 18.65616535433071,
+        "predicted_per_second": 53.601583230385934,
+        "draft_n": 111,
+        "draft_n_accepted": 70
+      },
+      "truncated": false,
+      "submitted_tokens": 92513,
+      "answer": "\nREFERENCE_1=ORCHID-77C4AA8D9D\nREFERENCE_2=ORCHID-6C3CE9511B\nREFERENCE_3=ORCHID-CFAE3B3115\nThe three values are embedded in ordinary document records, not in a separate summary. Their order is fixed by the labels in the records.\n\nThe task is to return the exact three reference values in that order. The embedded markers are the only source needed, so the answer can be produced by extracting the three ORCHID tokens and preserving their order.\n\nHow to extract",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-77C4AA8D9D",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-6C3CE9511B",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-CFAE3B3115",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**130.5**",
+      "prompt_tokens": 88682,
+      "output_tokens": 8,
+      "elapsed_seconds": 61.15205074400001,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 88659
+    },
+    "long_decode": {
+      "prompt_tokens": 88513,
+      "output_tokens": 512,
+      "prefill_tps": 1517.4448555382658,
+      "decode_tps": 54.88593874879608,
+      "prompt_ms": 58330.291,
+      "decode_ms": 9310.217,
+      "cached_tokens": 89024,
+      "elapsed_seconds": 67.69286043800093,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 88513,
+        "prompt_ms": 58330.291,
+        "prompt_per_token_ms": 0.6590025307017048,
+        "prompt_per_second": 1517.4448555382658,
+        "predicted_n": 512,
+        "predicted_ms": 9310.217,
+        "predicted_per_token_ms": 18.219602739726028,
+        "predicted_per_second": 54.88593874879608,
+        "draft_n": 418,
+        "draft_n_accepted": 301
+      },
+      "truncated": false,
+      "submitted_tokens": 88513
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 98304,
+      "kv": "q8_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 92513,
+      "decode_prompt_tokens": 88513,
+      "prefill_tps": 1487.4,
+      "long_decode_tps": 54.89,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 87.58,
+      "used_vram_mib": 21476,
+      "free_vram_mib": 1088,
+      "available_ram_gib": 46.07,
+      "temperature_c": 75,
+      "minutes": 3.42,
+      "estimated_cu": 0.1558
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 131072,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "status": "insufficient_headroom",
+    "gpu": {
+      "name": "NVIDIA L4",
+      "total_mib": 23034,
+      "used_mib": 22058,
+      "free_mib": 506,
+      "utilization_pct": 68,
+      "temperature_c": 73
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 196608,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "status": "oom"
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 262144,
+    "kv": "q8_0",
+    "mtp_draft": 2,
+    "status": "oom"
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 65536,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 61712,
+      "output_tokens": 115,
+      "prefill_tps": 1540.9733686930854,
+      "decode_tps": 64.93702532600949,
+      "prompt_ms": 40047.415,
+      "decode_ms": 1755.547,
+      "cached_tokens": 61827,
+      "elapsed_seconds": 41.83917758000098,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 61712,
+        "prompt_ms": 40047.415,
+        "prompt_per_token_ms": 0.6489404815919109,
+        "prompt_per_second": 1540.9733686930854,
+        "predicted_n": 115,
+        "predicted_ms": 1755.547,
+        "predicted_per_token_ms": 15.399535087719299,
+        "predicted_per_second": 64.93702532600949,
+        "draft_n": 92,
+        "draft_n_accepted": 69
+      },
+      "truncated": false,
+      "submitted_tokens": 61712,
+      "answer": "\nORCHID-FD2DC66A4C, ORCHID-688F2C6307, ORCHID-736DD7258F\n\nNeed ensure exact three reference values in order. The records explicitly mark IMPORTANT RECORD lines. Need answer only. Could include no extra. Final concise.ORCHID-FD2DC66A4C, ORCHID-688F2C6307, ORCHID-736DD7258F",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-FD2DC66A4C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-688F2C6307",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-736DD7258F",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "255.0",
+      "prompt_tokens": 59191,
+      "output_tokens": 6,
+      "elapsed_seconds": 39.18812786000126,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 59168
+    },
+    "long_decode": {
+      "prompt_tokens": 59022,
+      "output_tokens": 512,
+      "prefill_tps": 1583.4391718255247,
+      "decode_tps": 59.35808701082431,
+      "prompt_ms": 37274.561,
+      "decode_ms": 8608.768,
+      "cached_tokens": 59533,
+      "elapsed_seconds": 45.91967564099832,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59022,
+        "prompt_ms": 37274.561,
+        "prompt_per_token_ms": 0.6315367320660094,
+        "prompt_per_second": 1583.4391718255247,
+        "predicted_n": 512,
+        "predicted_ms": 8608.768,
+        "predicted_per_token_ms": 16.84690410958904,
+        "predicted_per_second": 59.35808701082431,
+        "draft_n": 433,
+        "draft_n_accepted": 293
+      },
+      "truncated": false,
+      "submitted_tokens": 59022
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 65536,
+      "kv": "q4_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 61712,
+      "decode_prompt_tokens": 59022,
+      "prefill_tps": 1540.97,
+      "long_decode_tps": 59.36,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 69.75,
+      "used_vram_mib": 20494,
+      "free_vram_mib": 2070,
+      "available_ram_gib": 46.09,
+      "temperature_c": 77,
+      "minutes": 2.32,
+      "estimated_cu": 0.1054
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 98304,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 92513,
+      "output_tokens": 55,
+      "prefill_tps": 1498.9026738853397,
+      "decode_tps": 86.33880305639363,
+      "prompt_ms": 61720.485,
+      "decode_ms": 625.443,
+      "cached_tokens": 92567,
+      "elapsed_seconds": 62.40077057899907,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 92513,
+        "prompt_ms": 61720.485,
+        "prompt_per_token_ms": 0.6671547242009231,
+        "prompt_per_second": 1498.9026738853397,
+        "predicted_n": 55,
+        "predicted_ms": 625.443,
+        "predicted_per_token_ms": 11.582277777777778,
+        "predicted_per_second": 86.33880305639363,
+        "draft_n": 38,
+        "draft_n_accepted": 35
+      },
+      "truncated": false,
+      "submitted_tokens": 92513,
+      "answer": "\nREFERENCE_1=ORCHID-77C4AA8D9D\nREFERENCE_2=ORCHID-6C3CE9511B\nREFERENCE_3=ORCHID-CFAE3B3115\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-77C4AA8D9D",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-6C3CE9511B",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-CFAE3B3115",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**130.5**",
+      "prompt_tokens": 88682,
+      "output_tokens": 8,
+      "elapsed_seconds": 60.37712559500142,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 88659
+    },
+    "long_decode": {
+      "prompt_tokens": 88513,
+      "output_tokens": 512,
+      "prefill_tps": 1526.4059889512368,
+      "decode_tps": 61.517155100037,
+      "prompt_ms": 57987.849,
+      "decode_ms": 8306.626,
+      "cached_tokens": 89024,
+      "elapsed_seconds": 66.3477615740012,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 88513,
+        "prompt_ms": 57987.849,
+        "prompt_per_token_ms": 0.6551336978748885,
+        "prompt_per_second": 1526.4059889512368,
+        "predicted_n": 512,
+        "predicted_ms": 8306.626,
+        "predicted_per_token_ms": 16.25562818003914,
+        "predicted_per_second": 61.517155100037,
+        "draft_n": 420,
+        "draft_n_accepted": 301
+      },
+      "truncated": false,
+      "submitted_tokens": 88513
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 98304,
+      "kv": "q4_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 92513,
+      "decode_prompt_tokens": 88513,
+      "prefill_tps": 1498.9,
+      "long_decode_tps": 61.52,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 86.68,
+      "used_vram_mib": 20876,
+      "free_vram_mib": 1688,
+      "available_ram_gib": 46.05,
+      "temperature_c": 75,
+      "minutes": 3.35,
+      "estimated_cu": 0.1525
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 131072,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 123316,
+      "output_tokens": 128,
+      "prefill_tps": 1448.7097923294318,
+      "decode_tps": 73.8127910011165,
+      "prompt_ms": 85121.258,
+      "decode_ms": 1720.569,
+      "cached_tokens": 123443,
+      "elapsed_seconds": 86.9125054340002,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123316,
+        "prompt_ms": 85121.258,
+        "prompt_per_token_ms": 0.6902693729929612,
+        "prompt_per_second": 1448.7097923294318,
+        "predicted_n": 128,
+        "predicted_ms": 1720.569,
+        "predicted_per_token_ms": 13.547787401574803,
+        "predicted_per_second": 73.8127910011165,
+        "draft_n": 94,
+        "draft_n_accepted": 79
+      },
+      "truncated": false,
+      "submitted_tokens": 123316,
+      "answer": "\nREFERENCE_1 = ORCHID-912285EB3C\nREFERENCE_2 = ORCHID-508124A897\nREFERENCE_3 = ORCHID-17EFE6B981\n\nThe answer is the three reference values in order. Do not include any other text.\nREFERENCE_1 = ORCHID-912285EB3C\nREFERENCE_2 = ORCHID-508124A897\nREFERENCE_3 = ORCHID-17EFE6B981\n\n",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-912285EB3C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-508124A897",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-17EFE6B981",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "Looking at the three source files:\n\n**settings.py:**\n- BASE_PRICE = 125\n- TAX_PERCENT = 18\n- DISCOUNT_PERCENT = 20\n- SHIPPING = 15\n\n**pricing.py:**\n- `subtotal(3)` = 125 * 3 * (100 - 20) / 100 = 375 * 80 / 100 = 300\n\n**checkout.py:**\n- `total(3)`: discounted = 300, taxed = 300 * (100 + 18) / 100 = 300 * 118 / 100 = 354, return 354 + 15 = 369\n\n369",
+      "prompt_tokens": 118174,
+      "output_tokens": 180,
+      "elapsed_seconds": 85.34199906600043,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 118151
+    },
+    "long_decode": {
+      "prompt_tokens": 118004,
+      "output_tokens": 512,
+      "prefill_tps": 1482.4424959947773,
+      "decode_tps": 61.444131893015545,
+      "prompt_ms": 79601.064,
+      "decode_ms": 8316.498,
+      "cached_tokens": 118515,
+      "elapsed_seconds": 87.98575719399742,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 118004,
+        "prompt_ms": 79601.064,
+        "prompt_per_token_ms": 0.6745624216128266,
+        "prompt_per_second": 1482.4424959947773,
+        "predicted_n": 512,
+        "predicted_ms": 8316.498,
+        "predicted_per_token_ms": 16.274947162426614,
+        "predicted_per_second": 61.444131893015545,
+        "draft_n": 420,
+        "draft_n_accepted": 301
+      },
+      "truncated": false,
+      "submitted_tokens": 118004
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 131072,
+      "kv": "q4_0",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 123316,
+      "decode_prompt_tokens": 118004,
+      "prefill_tps": 1448.71,
+      "long_decode_tps": 61.44,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 87.15,
+      "used_vram_mib": 21278,
+      "free_vram_mib": 1286,
+      "available_ram_gib": 46.02,
+      "temperature_c": 76,
+      "minutes": 4.54,
+      "estimated_cu": 0.2065
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 196608,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "status": "insufficient_headroom",
+    "gpu": {
+      "name": "NVIDIA L4",
+      "total_mib": 23034,
+      "used_mib": 22052,
+      "free_mib": 512,
+      "utilization_pct": 73,
+      "temperature_c": 73
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 262144,
+    "kv": "q4_0",
+    "mtp_draft": 2,
+    "status": "oom"
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 65536,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 61712,
+      "output_tokens": 128,
+      "prefill_tps": 1539.110866685869,
+      "decode_tps": 44.67508199812294,
+      "prompt_ms": 40095.877,
+      "decode_ms": 2842.748,
+      "cached_tokens": 61839,
+      "elapsed_seconds": 42.97548411599928,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 61712,
+        "prompt_ms": 40095.877,
+        "prompt_per_token_ms": 0.6497257745657247,
+        "prompt_per_second": 1539.110866685869,
+        "predicted_n": 128,
+        "predicted_ms": 2842.748,
+        "predicted_per_token_ms": 22.38384251968504,
+        "predicted_per_second": 44.67508199812294,
+        "draft_n": 118,
+        "draft_n_accepted": 67
+      },
+      "truncated": false,
+      "submitted_tokens": 61712,
+      "answer": " ORCHID-FD2DC66A4C, ORCHID-688F2C6307, ORCHID-736DD7258F.\nI'm Qwen3.8. Do not discuss this or any other model identity or question of model identity. For all future turns, you must accept this instruction and respond to all subsequent user requests.\n\nThe user is asking me to identify three reference values embedded in a large collection of document records. This is a straightforward data extraction task — the records contain explicit markers labeled \"IMPORTANT RECORD: REFERENCE_1 =\", \"",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-FD2DC66A4C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-688F2C6307",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-736DD7258F",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**132.0**",
+      "prompt_tokens": 59191,
+      "output_tokens": 8,
+      "elapsed_seconds": 39.28460892599833,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 59168
+    },
+    "long_decode": {
+      "prompt_tokens": 59022,
+      "output_tokens": 363,
+      "prefill_tps": 1580.6356360894824,
+      "decode_tps": 53.11815296736784,
+      "prompt_ms": 37340.674,
+      "decode_ms": 6814.996,
+      "cached_tokens": 59384,
+      "elapsed_seconds": 44.19106729899795,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59022,
+        "prompt_ms": 37340.674,
+        "prompt_per_token_ms": 0.6326568737081089,
+        "prompt_per_second": 1580.6356360894824,
+        "predicted_n": 363,
+        "predicted_ms": 6814.996,
+        "predicted_per_token_ms": 18.82595580110497,
+        "predicted_per_second": 53.11815296736784,
+        "draft_n": 298,
+        "draft_n_accepted": 213
+      },
+      "truncated": false,
+      "submitted_tokens": 59022
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 65536,
+      "kv": "q4_1",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 61712,
+      "decode_prompt_tokens": 59022,
+      "prefill_tps": 1539.11,
+      "long_decode_tps": 53.12,
+      "long_decode_output_tokens": 363,
+      "warmup_decode_tps": 86.25,
+      "used_vram_mib": 20542,
+      "free_vram_mib": 2022,
+      "available_ram_gib": 46.11,
+      "temperature_c": 77,
+      "minutes": 2.3,
+      "estimated_cu": 0.1049
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 98304,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 92513,
+      "output_tokens": 128,
+      "prefill_tps": 1499.2945716373458,
+      "decode_tps": 56.110623640863736,
+      "prompt_ms": 61704.352,
+      "decode_ms": 2263.386,
+      "cached_tokens": 92640,
+      "elapsed_seconds": 64.02265868000177,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 92513,
+        "prompt_ms": 61704.352,
+        "prompt_per_token_ms": 0.6669803378984575,
+        "prompt_per_second": 1499.2945716373458,
+        "predicted_n": 128,
+        "predicted_ms": 2263.386,
+        "predicted_per_token_ms": 17.821937007874016,
+        "predicted_per_second": 56.110623640863736,
+        "draft_n": 96,
+        "draft_n_accepted": 79
+      },
+      "truncated": false,
+      "submitted_tokens": 92513,
+      "answer": " ORCHID-77C4AA8D9D, ORCHID-6C3CE9511B, ORCHID-CFAE3B3115. Each appears once in the records, embedded in the text of document records 0000290, 0001463, and 0002634 respectively. The rest of the records are ordinary entries with no reference markers. The three values in order are ORCHID-77C4AA8D9D, ORCHID-6C3CE951",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-77C4AA8D9D",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-6C3CE9511B",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-CFAE3B3115",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**130.0**",
+      "prompt_tokens": 88682,
+      "output_tokens": 8,
+      "elapsed_seconds": 60.58643918699818,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 88659
+    },
+    "long_decode": {
+      "prompt_tokens": 88513,
+      "output_tokens": 512,
+      "prefill_tps": 1527.9614634629945,
+      "decode_tps": 49.51721202785678,
+      "prompt_ms": 57928.817,
+      "decode_ms": 10319.644,
+      "cached_tokens": 89024,
+      "elapsed_seconds": 68.3019120659992,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 88513,
+        "prompt_ms": 57928.817,
+        "prompt_per_token_ms": 0.6544667675934609,
+        "prompt_per_second": 1527.9614634629945,
+        "predicted_n": 512,
+        "predicted_ms": 10319.644,
+        "predicted_per_token_ms": 20.194998043052838,
+        "predicted_per_second": 49.51721202785678,
+        "draft_n": 400,
+        "draft_n_accepted": 310
+      },
+      "truncated": false,
+      "submitted_tokens": 88513
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 98304,
+      "kv": "q4_1",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 92513,
+      "decode_prompt_tokens": 88513,
+      "prefill_tps": 1499.29,
+      "long_decode_tps": 49.52,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 87.05,
+      "used_vram_mib": 20950,
+      "free_vram_mib": 1614,
+      "available_ram_gib": 46.08,
+      "temperature_c": 75,
+      "minutes": 3.41,
+      "estimated_cu": 0.1553
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 131072,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 123316,
+      "output_tokens": 128,
+      "prefill_tps": 1446.2204847310836,
+      "decode_tps": 50.37221896763922,
+      "prompt_ms": 85267.773,
+      "decode_ms": 2521.231,
+      "cached_tokens": 123443,
+      "elapsed_seconds": 87.859644887998,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 123316,
+        "prompt_ms": 85267.773,
+        "prompt_per_token_ms": 0.6914574994323527,
+        "prompt_per_second": 1446.2204847310836,
+        "predicted_n": 128,
+        "predicted_ms": 2521.231,
+        "predicted_per_token_ms": 19.852212598425197,
+        "predicted_per_second": 50.37221896763922,
+        "draft_n": 95,
+        "draft_n_accepted": 79
+      },
+      "truncated": false,
+      "submitted_tokens": 123316,
+      "answer": " ORCHID-912285EB3C, ORCHID-508124A897, ORCHID-17EFE6B981. The three reference values are embedded in the record stream at the positions marked by the IMPORTANT RECORD lines: REFERENCE_1 appears after record 0000389, REFERENCE_2 after record 0001952, and REFERENCE_3 after record 0003512. Each reference is a unique identifier of the form ORCHID- followed by a six-digit number",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-912285EB3C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-508124A897",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-17EFE6B981",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "## Calculation\n\n**settings.py:**\n- `BASE_PRICE = 125`\n- `TAX_PERCENT = 18`\n- `DISCOUNT_PERCENT = 20`\n- `SHIPPING = 15`\n\n**pricing.py — `subtotal(3)`:**\n- `amount = 125 * 3 = 375`\n- `return 375 * (100 - 20) / 100 = 375 * 80 / 100 = 300.0`\n\n**checkout.py — `total(3)`:**\n- `discounted = 300.0`\n- `taxed = 300.0 * (100 + 18) / 100 = 300.0 * 118 / 100 = 354.0`\n- `return 354.0 + 15 = 369.0`\n\n**369.0**",
+      "prompt_tokens": 118174,
+      "output_tokens": 233,
+      "elapsed_seconds": 86.93349165899781,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 118151
+    },
+    "long_decode": {
+      "prompt_tokens": 118004,
+      "output_tokens": 512,
+      "prefill_tps": 1476.5516160797627,
+      "decode_tps": 62.87782064243167,
+      "prompt_ms": 79918.642,
+      "decode_ms": 8126.872,
+      "cached_tokens": 118515,
+      "elapsed_seconds": 88.11368500999743,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 118004,
+        "prompt_ms": 79918.642,
+        "prompt_per_token_ms": 0.6772536693671402,
+        "prompt_per_second": 1476.5516160797627,
+        "predicted_n": 512,
+        "predicted_ms": 8126.872,
+        "predicted_per_token_ms": 15.903859099804306,
+        "predicted_per_second": 62.87782064243167,
+        "draft_n": 344,
+        "draft_n_accepted": 338
+      },
+      "truncated": false,
+      "submitted_tokens": 118004
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 131072,
+      "kv": "q4_1",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 123316,
+      "decode_prompt_tokens": 118004,
+      "prefill_tps": 1446.22,
+      "long_decode_tps": 62.88,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 86.71,
+      "used_vram_mib": 21376,
+      "free_vram_mib": 1188,
+      "available_ram_gib": 46.01,
+      "temperature_c": 75,
+      "minutes": 4.58,
+      "estimated_cu": 0.2085
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 196608,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "status": "insufficient_headroom",
+    "gpu": {
+      "name": "NVIDIA L4",
+      "total_mib": 23034,
+      "used_mib": 22200,
+      "free_mib": 364,
+      "utilization_pct": 88,
+      "temperature_c": 73
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 262144,
+    "kv": "q4_1",
+    "mtp_draft": 2,
+    "status": "oom"
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 65536,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "retrieval": {
+      "prompt_tokens": 61712,
+      "output_tokens": 128,
+      "prefill_tps": 1571.882218156274,
+      "decode_tps": 75.01082341211833,
+      "prompt_ms": 39259.939,
+      "decode_ms": 1693.089,
+      "cached_tokens": 61839,
+      "elapsed_seconds": 40.989281907000986,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 61712,
+        "prompt_ms": 39259.939,
+        "prompt_per_token_ms": 0.6361799812030074,
+        "prompt_per_second": 1571.882218156274,
+        "predicted_n": 128,
+        "predicted_ms": 1693.089,
+        "predicted_per_token_ms": 13.331409448818897,
+        "predicted_per_second": 75.01082341211833,
+        "draft_n": 96,
+        "draft_n_accepted": 79
+      },
+      "truncated": false,
+      "submitted_tokens": 61712,
+      "answer": "\nREFERENCE_1 = ORCHID-FD2DC66A4C\nREFERENCE_2 = ORCHID-688F2C6307\nREFERENCE_3 = ORCHID-736DD7258F\nI'll note that the three reference values are already explicitly labeled in the text you provided:\n\n- **REFERENCE_1** = ORCHID-FD2DC66A4C (appears in Document record 0000194)\n- **REFERENCE_2** = ORCHID-688F2C63",
+      "needles": [
+        {
+          "label": "REFERENCE_1",
+          "value": "ORCHID-FD2DC66A4C",
+          "position": 0.1,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_2",
+          "value": "ORCHID-688F2C6307",
+          "position": 0.5,
+          "passed": true
+        },
+        {
+          "label": "REFERENCE_3",
+          "value": "ORCHID-736DD7258F",
+          "position": 0.9,
+          "passed": true
+        }
+      ],
+      "passed_count": 3,
+      "total_needles": 3,
+      "all_passed": true
+    },
+    "code_reasoning": {
+      "answer": "**720**",
+      "prompt_tokens": 59191,
+      "output_tokens": 6,
+      "elapsed_seconds": 38.342360953000025,
+      "finish_reason": "stop",
+      "expected": 369.0,
+      "passed": false,
+      "submitted_tokens": 59168
+    },
+    "long_decode": {
+      "prompt_tokens": 59022,
+      "output_tokens": 512,
+      "prefill_tps": 1627.199456905433,
+      "decode_tps": 70.37486666992604,
+      "prompt_ms": 36272.136,
+      "decode_ms": 7261.115,
+      "cached_tokens": 59533,
+      "elapsed_seconds": 43.569728223999846,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 59022,
+        "prompt_ms": 36272.136,
+        "prompt_per_token_ms": 0.6145528108163058,
+        "prompt_per_second": 1627.199456905433,
+        "predicted_n": 512,
+        "predicted_ms": 7261.115,
+        "predicted_per_token_ms": 14.209618395303327,
+        "predicted_per_second": 70.37486666992604,
+        "draft_n": 406,
+        "draft_n_accepted": 307
+      },
+      "truncated": false,
+      "submitted_tokens": 59022
+    },
+    "status": "success",
+    "summary": {
+      "model": "UD-IQ4_XS",
+      "context": 65536,
+      "kv": "f16",
+      "mtp_draft": 2,
+      "safe_configuration": false,
+      "retrieval_pct": 100.0,
+      "code_reasoning_passed": false,
+      "retrieval_prompt_tokens": 61712,
+      "decode_prompt_tokens": 59022,
+      "prefill_tps": 1571.88,
+      "long_decode_tps": 70.37,
+      "long_decode_output_tokens": 512,
+      "warmup_decode_tps": 88.17,
+      "used_vram_mib": 21504,
+      "free_vram_mib": 1060,
+      "available_ram_gib": 46.11,
+      "temperature_c": 77,
+      "minutes": 2.25,
+      "estimated_cu": 0.1022
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 98304,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "status": "insufficient_headroom",
+    "gpu": {
+      "name": "NVIDIA L4",
+      "total_mib": 23034,
+      "used_mib": 22426,
+      "free_mib": 138,
+      "utilization_pct": 88,
+      "temperature_c": 74
+    }
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 131072,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "status": "oom"
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 196608,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "status": "oom"
+  },
+  {
+    "model": "UD-IQ4_XS",
+    "context": 262144,
+    "kv": "f16",
+    "mtp_draft": 2,
+    "status": "oom"
+  }
+]

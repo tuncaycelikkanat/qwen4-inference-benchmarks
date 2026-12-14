@@ -1,0 +1,5 @@
+model,disk_gib,context,cpu_moe_layers,mtp_draft,standard_tps,final_tps,coding_proxy_pct,tool_calling_pct,multi_step_passed,retrieval_pct,used_vram_mib,free_vram_mib,temperature_c,tokens_per_cu,minutes,estimated_cu
+UD-IQ3_XXS,26.76,65536,0,2,47.72,72.47,100.0,100.0,True,100.0,17834,4730,76,95569,9.43,0.429
+UD-IQ4_XS,29.84,65536,0,6,51.0,72.17,100.0,100.0,True,100.0,20924,1640,76,95164,6.68,0.304
+UD-Q4_K_XL,33.75,16384,4,0,40.93,50.85,100.0,60.0,True,100.0,21660,904,75,67051,11.59,0.527
+UD-Q5_K_XL,40.23,16384,8,0,37.4,44.34,100.0,100.0,False,100.0,21792,772,76,58470,11.81,0.537
